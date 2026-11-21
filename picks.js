@@ -2948,5 +2948,53 @@ const PICKS = [
     art: '<svg viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg"><g stroke="var(--accent)" stroke-linecap="round" stroke-linejoin="round" fill="none"><rect x="12" y="26" width="44" height="44" rx="4" stroke-width="2.4"/><path d="M20 62 L30 46 L38 56 L46 40 L48 62" stroke-width="2.2"/><rect x="64" y="26" width="44" height="44" rx="4" stroke-width="2.4" stroke-dasharray="5 5" opacity=".7"/><path d="M34 82 V96" stroke-width="1.6" opacity=".55"/><path d="M86 82 V96" stroke-width="1.6" opacity=".55"/><path d="M24 104 C24 96 44 96 44 104" stroke-width="2"/><path d="M76 104 C76 96 96 96 96 104" stroke-width="2" opacity=".6"/><path d="M56 48 H64" stroke-width="1.4" opacity=".4"/></g></svg>',
     excerpt: "If someone asked you to think about the idea of a dog, you’d likely conjure a specific image in your mind",
     note: "Hume held that to think about a dog at all you must first summon a picture of one, and that abstraction is only a picture used loosely. Uku Tooming, who co-wrote the paper this conversation is built around, points out that people with aphantasia form no mental images whatsoever and handle abstract concepts perfectly well — tending, if anything, toward strengths in logic and mathematics. What makes the exchange worth the eight minutes is how carefully he declines to overclaim: the finding embarrasses one empiricist rather than empiricism, since perception can start thinking without pictures doing the abstracting. It leaves open the stranger possibility that abstract thought runs on different machinery in different heads."
+  },
+  {
+    n: 186,
+    title: "The dumbing-down of programming",
+    author: "Ellen Ullman",
+    venue: "Salon",
+    year: 1998,
+    url: "https://www.salon.com/1998/05/12/feature_321/",
+    mins: 13,
+    kind: "essay",
+    lean: "a",
+    added: "2026-11-21",
+    accent: "#1E7A5F",
+    art: '<svg viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg"><g stroke="var(--accent)" stroke-linecap="round" stroke-linejoin="round" fill="none"><rect x="24" y="16" width="72" height="26" rx="3" stroke-width="2.4"/><path d="M32 26 H54" stroke-width="2"/><rect x="66" y="22" width="22" height="14" rx="2" stroke-width="1.6" opacity=".7"/><path d="M60 42 V54" stroke-width="1.4" opacity=".55"/><path d="M20 54 H100" stroke-width="2" opacity=".8"/><path d="M26 66 H94" stroke-width="1.8" stroke-dasharray="7 5" opacity=".6"/><path d="M22 78 H98" stroke-width="1.6" stroke-dasharray="4 6" opacity=".45"/><path d="M28 90 H92" stroke-width="1.4" stroke-dasharray="3 7" opacity=".3"/><path d="M24 101 H96" stroke-width="1.2" stroke-dasharray="2 8" opacity=".2"/><path d="M14 46 V108" stroke-width="1.2" opacity=".25"/><path d="M106 46 V108" stroke-width="1.2" opacity=".25"/></g></svg>',
+    excerpt: "Last month I committed an act of technical rebellion: I bought one operating system instead of another.",
+    note: "A San Francisco software engineer set out to buy Windows NT Server in the spring of 1998 and came home with Slackware Linux instead, and this is her account of why. Microsoft's AppWizard could generate thirty-six C++ class definitions in six clicks and about three minutes, leaving her, as she puts it, “a scrivener here, a filler-in of forms”; the install that followed, down to a stripped machine reporting NO ROM BASIC at one in the morning, reads like desktop archaeology. The argument underneath has aged into something close to prophecy: every layer of convenience moves knowledge out of people and into code, until the code runs and nobody is left who understands it. Her exhibit is IBM warning the FAA that come the millennium no one still knew the inner workings of the air-traffic host computer. A second part, published the following day, follows the thread to Linus Torvalds and a room of four hundred."
+  },
+  {
+    n: 187,
+    title: "Joy",
+    author: "Zadie Smith",
+    venue: "The New York Review of Books",
+    year: 2013,
+    url: "https://www.nybooks.com/articles/2013/01/10/joy/",
+    mins: 12,
+    kind: "memoir",
+    lean: "j",
+    added: "2026-11-21",
+    accent: "#A64D9E",
+    art: '<svg viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg"><g stroke="var(--accent)" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M60 46 L68 60 L60 74 L52 60 Z" stroke-width="2.4"/><circle cx="60" cy="60" r="24" stroke-width="2" opacity=".75"/><circle cx="60" cy="60" r="36" stroke-width="1.6" stroke-dasharray="9 7" opacity=".5"/><circle cx="60" cy="60" r="48" stroke-width="1.3" stroke-dasharray="4 9" opacity=".3"/><path d="M60 18 V30" stroke-width="1.8" opacity=".6"/><path d="M60 90 V102" stroke-width="1.8" opacity=".6"/><path d="M18 60 H30" stroke-width="1.8" opacity=".6"/><path d="M90 60 H102" stroke-width="1.8" opacity=".6"/><path d="M34 34 L42 42" stroke-width="1.4" opacity=".4"/><path d="M86 34 L78 42" stroke-width="1.4" opacity=".4"/><path d="M34 86 L42 78" stroke-width="1.4" opacity=".4"/><path d="M86 86 L78 78" stroke-width="1.4" opacity=".4"/></g></svg>',
+    excerpt: "It might be useful to distinguish between pleasure and joy. But maybe everybody does this very easily, all the time, and only I am confused.",
+    note: "The whole essay rests on a distinction. Pleasure is something a person has and can count on — a pineapple popsicle, an egg sandwich from a van on Washington Square — while joy arrives uninvited, carries terror inside it, and cannot be gone looking for. Smith tests that claim against a night at Fabric in 1999, when a DJ mixed one record into another and a stranger kept asking whether she was feeling it, and then against the flat morning after, when the whole experience seemed to have had no substance at all. What lifts it above a mood piece is the precision: the terms are handled the way a seminar handles them, on the evidence of the author's own life, and the comforting conclusion is refused. Joy, she decides, hurts about as much as it is worth."
+  },
+  {
+    n: 188,
+    title: "She died at the San Diego border. A surveillance camera was in plain sight",
+    author: "Lillian Perlmutter",
+    venue: "MIT Technology Review",
+    year: 2026,
+    url: "https://www.technologyreview.com/2026/09/21/1144170/border-towers-surveillance-feature/",
+    mins: 16,
+    kind: "journalism",
+    lean: "b",
+    added: "2026-11-21",
+    accent: "#2B8CA8",
+    art: '<svg viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg"><g stroke="var(--accent)" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M30 100 V34" stroke-width="2.4"/><path d="M22 100 L30 86 L38 100" stroke-width="1.6" opacity=".6"/><rect x="24" y="24" width="13" height="10" rx="2" stroke-width="2.2"/><path d="M38 28 L104 44" stroke-width="1.5" stroke-dasharray="7 5" opacity=".65"/><path d="M38 34 L100 72" stroke-width="1.5" stroke-dasharray="7 5" opacity=".65"/><path d="M104 44 L100 72" stroke-width="1.1" stroke-dasharray="3 6" opacity=".3"/><path d="M8 100 H44" stroke-width="2" opacity=".5"/><path d="M44 100 C62 92 74 104 92 96 L112 100" stroke-width="2" opacity=".5"/><circle cx="84" cy="88" r="3.4" stroke-width="2.2"/></g></svg>',
+    excerpt: "She had only walked for a couple of hours, and already she was lost.",
+    note: "Graciela Gómez Hernández crossed from Tijuana in September 2025, was lost within hours, and was found three weeks later about a hundred yards inside the United States, a mile from a surveillance tower that had stood on that ridge since 2019. The reporting built around that fact is patient and quietly devastating: Border Patrol now fields 803 towers with 175 more planned at a cost of $1.4 billion, roughly half of them from Anduril, whose newest model judges on its own whether a moving object in the frame is worth a person looking at it. A companion analysis places at least 81 deaths since 2022 inside a tower's unobstructed field of view. Nobody will say whether the tower near her saw her, which leaves two readings and no comfort in either, and a 2020 RAND assessment had already conceded that what these towers actually accomplish is not directly observable and that their real value is probably deterrence."
   }
 ];
