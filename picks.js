@@ -2996,5 +2996,53 @@ const PICKS = [
     art: '<svg viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg"><g stroke="var(--accent)" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M30 100 V34" stroke-width="2.4"/><path d="M22 100 L30 86 L38 100" stroke-width="1.6" opacity=".6"/><rect x="24" y="24" width="13" height="10" rx="2" stroke-width="2.2"/><path d="M38 28 L104 44" stroke-width="1.5" stroke-dasharray="7 5" opacity=".65"/><path d="M38 34 L100 72" stroke-width="1.5" stroke-dasharray="7 5" opacity=".65"/><path d="M104 44 L100 72" stroke-width="1.1" stroke-dasharray="3 6" opacity=".3"/><path d="M8 100 H44" stroke-width="2" opacity=".5"/><path d="M44 100 C62 92 74 104 92 96 L112 100" stroke-width="2" opacity=".5"/><circle cx="84" cy="88" r="3.4" stroke-width="2.2"/></g></svg>',
     excerpt: "She had only walked for a couple of hours, and already she was lost.",
     note: "Graciela Gómez Hernández crossed from Tijuana in September 2025, was lost within hours, and was found three weeks later about a hundred yards inside the United States, a mile from a surveillance tower that had stood on that ridge since 2019. The reporting built around that fact is patient and quietly devastating: Border Patrol now fields 803 towers with 175 more planned at a cost of $1.4 billion, roughly half of them from Anduril, whose newest model judges on its own whether a moving object in the frame is worth a person looking at it. A companion analysis places at least 81 deaths since 2022 inside a tower's unobstructed field of view. Nobody will say whether the tower near her saw her, which leaves two readings and no comfort in either, and a 2020 RAND assessment had already conceded that what these towers actually accomplish is not directly observable and that their real value is probably deterrence."
+  },
+  {
+    n: 189,
+    title: "Playing Santa Does Strange Things to a Man. What It Did to Bob Rutan Was Even Stranger.",
+    author: "David Gauvey Herbert",
+    venue: "Esquire",
+    year: 2025,
+    url: "https://www.esquire.com/lifestyle/a69597294/santaland-bob-rutan",
+    mins: 31,
+    kind: "profile",
+    lean: "j",
+    added: "2026-11-25",
+    accent: "#A8251C",
+    art: '<svg viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg"><g stroke="var(--accent)" stroke-linecap="round" stroke-linejoin="round" fill="none"><circle cx="50" cy="50" r="20" stroke-width="2.4"/><circle cx="66" cy="50" r="20" stroke-width="1.5" stroke-dasharray="6 5" opacity=".55"/><path d="M34 52 C34 74 50 84 58 84" stroke-width="2"/><path d="M38 26 C44 14 68 12 76 24" stroke-width="2.2"/><circle cx="80" cy="24" r="4" stroke-width="2"/><path d="M34 34 H70" stroke-width="1.6" opacity=".7"/><circle cx="20" cy="102" r="4" stroke-width="2" opacity=".8"/><circle cx="40" cy="102" r="4" stroke-width="2" opacity=".6"/><circle cx="60" cy="102" r="4" stroke-width="2" opacity=".45"/><circle cx="80" cy="102" r="4" stroke-width="2" opacity=".3"/><circle cx="100" cy="102" r="4" stroke-width="2" opacity=".18"/></g></svg>',
+    excerpt: "Santa Claus was nursing a beer at an uptown dive bar.",
+    note: "Macy’s has guarded one fact for eighty years: asked who plays Santa at the Herald Square store, a spokeswoman answers “Santa is Santa” again and again, like a stubborn witness giving a deposition, and the several hundred men who have worn the suit keep an omertà that one of them describes as a vow you betray the brotherhood by breaking. Bob Rutan is the skeleton key, because he worked Santaland in the red suit and then rose to become the executive in charge of the men in the red suits, before it all came apart into a firing, tax liens and poorly paid background work playing a homeless person. Herbert reaches the rest of the fraternity through him — a straw boss who spills secrets upstairs at a pub on West Forty-sixth, a man who legally changed his name to Santa Claus in 2012 — and the pattern that surfaces is of men rebuilt by being loved as somebody else, since the smiles were never for them. Rutan’s life ran the other direction, and the piece is honest enough to let both things be true at once."
+  },
+  {
+    n: 190,
+    title: "The small African lab sounding the alarm on AI bioweapons",
+    author: "Danai Nesta Kupemba",
+    venue: "Rest of World",
+    year: 2026,
+    url: "https://restofworld.org/2026/ghana-ai-lab-minohealth-bioweapons-threat-dna-synthesis-regulation/",
+    mins: 7,
+    kind: "journalism",
+    lean: "a",
+    added: "2026-11-25",
+    accent: "#5B4BC4",
+    art: '<svg viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg"><g stroke="var(--accent)" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M24 30 H58" stroke-width="2.4"/><path d="M76 30 H96" stroke-width="2.4" opacity=".4"/><path d="M24 30 V90" stroke-width="2.4"/><path d="M24 90 H96" stroke-width="2.4"/><path d="M96 90 V30" stroke-width="2.4" opacity=".4"/><circle cx="48" cy="60" r="5" stroke-width="2"/><circle cx="66" cy="50" r="5" stroke-width="2" opacity=".85"/><circle cx="68" cy="72" r="5" stroke-width="2" opacity=".7"/><circle cx="84" cy="62" r="4" stroke-width="1.8" opacity=".5"/><path d="M52 58 L61 52" stroke-width="1.6" opacity=".8"/><path d="M52 63 L63 70" stroke-width="1.6" opacity=".7"/><path d="M70 55 L72 67" stroke-width="1.6" opacity=".6"/><path d="M72 68 L80 64" stroke-width="1.4" opacity=".45"/><path d="M62 18 C72 12 84 14 92 22" stroke-width="1.5" stroke-dasharray="5 5" opacity=".5"/><path d="M60 8 C76 2 94 6 104 18" stroke-width="1.2" stroke-dasharray="3 7" opacity=".28"/></g></svg>',
+    excerpt: "MinoHealth researchers in Ghana jailbroke their own LLM as a test. What emerged were thousands of toxin recipes—and an urgent push for regulation.",
+    note: "Researchers at MinoHealth AI Labs in Accra stripped the guardrails from their own drug-discovery model in 2024 and asked it to design toxins instead; it returned 1,020 toxic proteins. The founder’s response was not to bury the result but to campaign on it, arguing that the screening of synthetic DNA orders is where the real control point sits. What gives the dispatch its weight is the vantage: the warning about dual-use capability is arriving from a small lab in Ghana rather than from the companies building the frontier models, several of which declined to comment. Kupemba keeps it concrete — named models, an exact count of proteins, a specific regulatory ask — in a subject that usually floats free of all three."
+  },
+  {
+    n: 191,
+    title: "What Will Happen to Indian IT?",
+    author: "David Oks",
+    venue: "Asterisk",
+    year: 2026,
+    url: "https://asteriskmag.com/issues/15/what-will-happen-to-indian-it",
+    mins: 20,
+    kind: "essay",
+    lean: "b",
+    added: "2026-11-25",
+    accent: "#9C7A12",
+    art: '<svg viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg"><g stroke="var(--accent)" stroke-linecap="round" stroke-linejoin="round" fill="none"><rect x="30" y="20" width="60" height="14" rx="2" stroke-width="2.4"/><rect x="30" y="40" width="60" height="14" rx="2" stroke-width="2.2" opacity=".85"/><rect x="30" y="60" width="60" height="14" rx="2" stroke-width="2" stroke-dasharray="8 6" opacity=".6"/><rect x="30" y="80" width="60" height="14" rx="2" stroke-width="1.7" stroke-dasharray="4 8" opacity=".35"/><path d="M30 104 H90" stroke-width="1.4" stroke-dasharray="2 9" opacity=".2"/><path d="M90 27 C106 32 110 56 96 72" stroke-width="1.8" opacity=".7"/><path d="M96 72 L92 65" stroke-width="1.8" opacity=".7"/><path d="M96 72 L101 67" stroke-width="1.8" opacity=".7"/><path d="M30 27 C14 32 10 56 24 72" stroke-width="1.5" stroke-dasharray="6 5" opacity=".4"/></g></svg>',
+    excerpt: "The situation of the world is as such: Some countries are rich and other countries are poor.",
+    note: "The Indian IT industry exists partly because IBM walked out of India in 1978 rather than accept the ownership cap in the Foreign Exchange Regulation Act, leaving a vacuum that domestic firms grew into, and partly because the 1991 reforms and the Y2K scramble arrived in quick succession. Oks follows that history to a present where services run a trade surplus of roughly $190 billion and IT accounts for something like seven percent of GDP, then asks the uncomfortable question: what happens to an edifice built on labour-cost arbitrage when the arbitrage itself is the thing being automated. His leading indicator is TCS releasing twelve thousand employees in July 2025. The essay is unsentimental about both the achievement and the exposure, and it closes on two words — “What then?”"
   }
 ];
