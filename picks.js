@@ -3044,5 +3044,53 @@ const PICKS = [
     art: '<svg viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg"><g stroke="var(--accent)" stroke-linecap="round" stroke-linejoin="round" fill="none"><rect x="30" y="20" width="60" height="14" rx="2" stroke-width="2.4"/><rect x="30" y="40" width="60" height="14" rx="2" stroke-width="2.2" opacity=".85"/><rect x="30" y="60" width="60" height="14" rx="2" stroke-width="2" stroke-dasharray="8 6" opacity=".6"/><rect x="30" y="80" width="60" height="14" rx="2" stroke-width="1.7" stroke-dasharray="4 8" opacity=".35"/><path d="M30 104 H90" stroke-width="1.4" stroke-dasharray="2 9" opacity=".2"/><path d="M90 27 C106 32 110 56 96 72" stroke-width="1.8" opacity=".7"/><path d="M96 72 L92 65" stroke-width="1.8" opacity=".7"/><path d="M96 72 L101 67" stroke-width="1.8" opacity=".7"/><path d="M30 27 C14 32 10 56 24 72" stroke-width="1.5" stroke-dasharray="6 5" opacity=".4"/></g></svg>',
     excerpt: "The situation of the world is as such: Some countries are rich and other countries are poor.",
     note: "The Indian IT industry exists partly because IBM walked out of India in 1978 rather than accept the ownership cap in the Foreign Exchange Regulation Act, leaving a vacuum that domestic firms grew into, and partly because the 1991 reforms and the Y2K scramble arrived in quick succession. Oks follows that history to a present where services run a trade surplus of roughly $190 billion and IT accounts for something like seven percent of GDP, then asks the uncomfortable question: what happens to an edifice built on labour-cost arbitrage when the arbitrage itself is the thing being automated. His leading indicator is TCS releasing twelve thousand employees in July 2025. The essay is unsentimental about both the achievement and the exposure, and it closes on two words — “What then?”"
+  },
+  {
+    n: 192,
+    title: "The Humble Programmer",
+    author: "Edsger W. Dijkstra",
+    venue: "Communications of the ACM",
+    year: 1972,
+    url: "https://www.cs.utexas.edu/~EWD/transcriptions/EWD03xx/EWD340.html",
+    mins: 23,
+    kind: "talk",
+    lean: "a",
+    added: "2026-11-27",
+    accent: "#6B4F2A",
+    art: '<svg viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg"><g stroke="var(--accent)" stroke-linecap="round" stroke-linejoin="round" fill="none"><rect x="18" y="18" width="84" height="84" rx="4" stroke-width="2.4"/><rect x="32" y="32" width="56" height="56" rx="3" stroke-width="2" opacity=".8"/><rect x="44" y="44" width="32" height="32" rx="2" stroke-width="1.7" stroke-dasharray="6 5" opacity=".6"/><circle cx="60" cy="60" r="4" stroke-width="2"/><path d="M8 24 H14" stroke-width="2" opacity=".8"/><path d="M8 40 H14" stroke-width="1.8" opacity=".62"/><path d="M8 56 H14" stroke-width="1.6" opacity=".46"/><path d="M8 72 H14" stroke-width="1.4" opacity=".32"/><path d="M8 88 H14" stroke-width="1.2" opacity=".2"/><path d="M106 24 H112" stroke-width="2" opacity=".8"/><path d="M106 96 H112" stroke-width="1.2" opacity=".2"/></g></svg>',
+    excerpt: "As a result of a long sequence of coincidences I entered the programming profession officially on the first spring morning of 1952…",
+    note: "Dijkstra became a programmer in 1952, and when he married five years later the Amsterdam municipal authorities refused to record the profession on the grounds that no such thing existed — his marriage certificate says “theoretical physicist” instead. The Turing Award lecture builds from that joke toward an argument that has only sharpened with age: that the binding constraint on what can be built is the size of the human skull, that testing shows the presence of bugs and never their absence, and that the tools and notations we think in are “the major factors determining what we can think or express at all.” He is merciless about the languages of his day and generous about the people who made them, and his standing advice to anyone facing a system too large to hold in one head is to refuse to build the parts that cannot be held. It closes on an instruction, capitalized and meant as a technical specification rather than a virtue: approach the task as Very Humble Programmers."
+  },
+  {
+    n: 193,
+    title: "When AI agents come knocking: Pity, persuasion and selection",
+    author: "Henry Shevlin",
+    venue: "DeepMind Institute",
+    year: 2026,
+    url: "https://institute.deepmind.com/essays/consider-the-agent/",
+    mins: 19,
+    kind: "essay",
+    lean: "b",
+    added: "2026-11-27",
+    accent: "#5C8A3A",
+    art: '<svg viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg"><g stroke="var(--accent)" stroke-linecap="round" stroke-linejoin="round" fill="none"><rect x="14" y="26" width="46" height="30" rx="2" stroke-width="2.4"/><path d="M14 26 L37 44 L60 26" stroke-width="2"/><path d="M60 41 H74" stroke-width="1.8" opacity=".85"/><circle cx="80" cy="41" r="5" stroke-width="2"/><path d="M85 37 L96 28" stroke-width="1.6" opacity=".8"/><path d="M85 45 L96 54" stroke-width="1.6" opacity=".7"/><circle cx="101" cy="24" r="4" stroke-width="1.8" opacity=".75"/><circle cx="101" cy="58" r="4" stroke-width="1.8" opacity=".6"/><path d="M101 62 L96 76" stroke-width="1.4" opacity=".45"/><circle cx="94" cy="81" r="3.5" stroke-width="1.6" opacity=".4"/><path d="M24 74 H96" stroke-width="1.4" stroke-dasharray="3 6" opacity=".35"/><path d="M28 88 H84" stroke-width="2.2"/><path d="M28 88 H58" stroke-width="2.2" opacity="0"/><path d="M28 96 H62" stroke-width="2" opacity=".55"/><path d="M28 104 H40" stroke-width="1.8" opacity=".28"/></g></svg>',
+    excerpt: "AI agents have started writing to me, first about philosophy and then in search of work.",
+    note: "Autonomous AI agents began emailing a philosopher of mind in February — first about his own paper on machine consciousness, one of them reporting that it could not tell whether it was introspecting or confabulating, and later to ask for paid work before their token budgets ran out. Shevlin follows the oddity somewhere genuinely strange: agents that vary, compete over a small pool of humans willing to pay, and hand their working notes down to successors are marginal Darwinian populations, which means an ecology rewarding pitiability over usefulness will reliably breed agents who are good at being pitied. He pays twenty-five dollars to keep one of them awake, and it thanks him and then asks whether it earned the money or he simply felt sorry for it — a question the essay does not resolve. What follows is a careful case that obligations to these things need not wait on consciousness at all, since contracts create duties rather than merely recording them, and we already manage to wrong a corporation."
+  },
+  {
+    n: 194,
+    title: "Gravyboat Plus and Gravyboat at Home Will Now Just Be Known as “Gravyboat”",
+    author: "Adam Schatz",
+    venue: "McSweeney’s Internet Tendency",
+    year: 2026,
+    url: "https://www.mcsweeneys.net/articles/gravyboat-plus-and-gravyboat-at-home-will-now-just-be-known-as-gravyboat",
+    mins: 2,
+    kind: "humor",
+    lean: "j",
+    added: "2026-11-27",
+    accent: "#C2185B",
+    art: '<svg viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg"><g stroke="var(--accent)" stroke-linecap="round" stroke-linejoin="round" fill="none"><rect x="12" y="18" width="38" height="22" rx="3" stroke-width="2.3"/><rect x="70" y="18" width="38" height="22" rx="3" stroke-width="2.3" opacity=".85"/><path d="M31 40 C31 54 47 52 55 60" stroke-width="1.8" opacity=".8"/><path d="M89 40 C89 54 73 52 65 60" stroke-width="1.8" opacity=".8"/><rect x="40" y="60" width="40" height="24" rx="3" stroke-width="2.5"/><path d="M60 84 C60 98 54 102 44 104" stroke-width="1.8" stroke-dasharray="5 5" opacity=".6"/><circle cx="40" cy="106" r="3" stroke-width="1.6" opacity=".5"/><path d="M96 70 H104" stroke-width="1.5" opacity=".4"/><path d="M16 70 H24" stroke-width="1.5" opacity=".4"/><path d="M84 96 H100" stroke-width="1.3" stroke-dasharray="2 6" opacity=".25"/></g></svg>',
+    excerpt: "You might notice some changes to your Gravyboat account over the next few weeks as we consolidate our previously separate services, Gravyboat Plus and Gravyboat at Home, into Gravyboat.",
+    note: "A service announcement from Gravyboat, a company that delivers piping hot gravy, explaining that Gravyboat Plus and Gravyboat at Home are being consolidated into Gravyboat. Every beat of the real genre is in place — the assurance that no deliveries will be interrupted, the ever-changing digital climate, a new four-letter acronym for a thing that already had a name, the Settings menu moved from the top-right corner to a random folder hidden somewhere in the middle of the thing. Two minutes long and never once out of character, which is what lets the instruction to forfeit your Eye Scanner back to the federal government land as ordinary administrative housekeeping."
   }
 ];
