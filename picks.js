@@ -3092,5 +3092,53 @@ const PICKS = [
     art: '<svg viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg"><g stroke="var(--accent)" stroke-linecap="round" stroke-linejoin="round" fill="none"><rect x="12" y="18" width="38" height="22" rx="3" stroke-width="2.3"/><rect x="70" y="18" width="38" height="22" rx="3" stroke-width="2.3" opacity=".85"/><path d="M31 40 C31 54 47 52 55 60" stroke-width="1.8" opacity=".8"/><path d="M89 40 C89 54 73 52 65 60" stroke-width="1.8" opacity=".8"/><rect x="40" y="60" width="40" height="24" rx="3" stroke-width="2.5"/><path d="M60 84 C60 98 54 102 44 104" stroke-width="1.8" stroke-dasharray="5 5" opacity=".6"/><circle cx="40" cy="106" r="3" stroke-width="1.6" opacity=".5"/><path d="M96 70 H104" stroke-width="1.5" opacity=".4"/><path d="M16 70 H24" stroke-width="1.5" opacity=".4"/><path d="M84 96 H100" stroke-width="1.3" stroke-dasharray="2 6" opacity=".25"/></g></svg>',
     excerpt: "You might notice some changes to your Gravyboat account over the next few weeks as we consolidate our previously separate services, Gravyboat Plus and Gravyboat at Home, into Gravyboat.",
     note: "A service announcement from Gravyboat, a company that delivers piping hot gravy, explaining that Gravyboat Plus and Gravyboat at Home are being consolidated into Gravyboat. Every beat of the real genre is in place — the assurance that no deliveries will be interrupted, the ever-changing digital climate, a new four-letter acronym for a thing that already had a name, the Settings menu moved from the top-right corner to a random folder hidden somewhere in the middle of the thing. Two minutes long and never once out of character, which is what lets the instruction to forfeit your Eye Scanner back to the federal government land as ordinary administrative housekeeping."
+  },
+  {
+    n: 195,
+    title: "You and Your Research",
+    author: "Richard W. Hamming",
+    venue: "Bell Communications Research Colloquium",
+    year: 1986,
+    url: "https://www.cs.virginia.edu/~robins/YouAndYourResearch.html",
+    mins: 62,
+    kind: "talk",
+    lean: "b",
+    added: "2026-12-01",
+    accent: "#3F6FA8",
+    art: '<svg viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg"><g stroke="var(--accent)" stroke-linecap="round" stroke-linejoin="round" fill="none"><rect x="10" y="26" width="34" height="64" rx="2" stroke-width="2.4"/><path d="M10 90 L36 72" stroke-width="2.2"/><path d="M44 90 A34 34 0 0 0 10 56" stroke-width="1.3" stroke-dasharray="4 5" opacity=".4"/><path d="M42 44 L60 38" stroke-width="1.7" opacity=".8"/><path d="M42 56 L62 54" stroke-width="1.6" opacity=".6"/><path d="M42 68 L60 72" stroke-width="1.5" opacity=".42"/><rect x="76" y="26" width="34" height="64" rx="2" stroke-width="2.4" opacity=".85"/><path d="M103 26 V90" stroke-width="1.6" opacity=".55"/><circle cx="98" cy="58" r="2.6" stroke-width="1.6" opacity=".7"/><path d="M6 100 H114" stroke-width="1.4" opacity=".3"/><path d="M14 113 C44 113 68 107 108 93" stroke-width="1.8" opacity=".5"/></g></svg>',
+    excerpt: "It's a pleasure to be here. I doubt if I can live up to the Introduction.",
+    note: "In March 1986 Hamming stood up at Bellcore and asked a room of working scientists why so few of them would do work anyone remembered, then spent two hours answering without flattering anyone present. The evidence is thirty years of watching Bell Labs from the inside: the people who ate at the table where the important problems got argued about and the people who did not, the colleagues who worked behind a closed door and got more done each day while slowly losing track of what was worth doing at all, the good papers that never became significant because nobody had decided in advance what mattered. His claim is that significance is mostly a managed system rather than a gift — courage, compounding effort, and the ability to believe a theory enough to work on it while doubting it enough to notice when it breaks — and that most of it is available to people of ordinary ability who are willing to be deliberate about it. The transcript keeps the question-and-answer session, which is half the pleasure, because the audience pushes back and he declines to soften."
+  },
+  {
+    n: 196,
+    title: "All Possible Views About Humanity's Future Are Wild",
+    author: "Holden Karnofsky",
+    venue: "Cold Takes",
+    year: 2021,
+    url: "https://www.cold-takes.com/all-possible-views-about-humanitys-future-are-wild/",
+    mins: 13,
+    kind: "scenario",
+    lean: "a",
+    added: "2026-12-01",
+    accent: "#0E3B43",
+    art: '<svg viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg"><g stroke="var(--accent)" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M60 48 C78 48 90 60 90 74" stroke-width="1.8" opacity=".8"/><path d="M60 48 C42 48 30 36 30 22" stroke-width="1.8" opacity=".55"/><path d="M90 74 C90 92 74 102 56 100" stroke-width="1.5" stroke-dasharray="5 6" opacity=".38"/><path d="M30 22 C30 12 40 6 52 8" stroke-width="1.3" stroke-dasharray="4 6" opacity=".26"/><circle cx="60" cy="48" r="3.4" stroke-width="2.4"/><path d="M60 38 V30" stroke-width="1.6" opacity=".8"/><circle cx="84" cy="62" r="2" stroke-width="1.5" opacity=".48"/><circle cx="40" cy="34" r="1.8" stroke-width="1.4" opacity=".38"/><circle cx="88" cy="86" r="1.6" stroke-width="1.3" opacity=".28"/><circle cx="34" cy="14" r="1.5" stroke-width="1.2" opacity=".22"/><path d="M10 112 H110" stroke-width="1.6" opacity=".45"/><path d="M16 105 V119" stroke-width="2.2"/><path d="M38 109 V115" stroke-width="1.3" opacity=".32"/><path d="M62 109 V115" stroke-width="1.2" opacity=".24"/><path d="M86 109 V115" stroke-width="1.1" opacity=".16"/></g></svg>',
+    excerpt: "We seem to be among the earliest living beings in the galaxy.",
+    note: "Karnofsky's opening move is to grant the skeptic everything and then show that it does not help. If humanity ever spreads across the galaxy — even on a deliberately unambitious schedule, five hundred years to get going and a hundred thousand to finish the job — then we are among the very earliest intelligent beings in it, which is a strange thing to be. If we never spread at all, that is stranger still, because something has to stop us, and the empty sky suggests nothing already has. Thirteen minutes long, written in plain declarative sentences with its own four-bullet summary sitting at the top, and the method is the valuable part: not an argument that the wild thing is true, but a demonstration that every available alternative is wild too, which leaves no comfortable position to retreat to."
+  },
+  {
+    n: 197,
+    title: "In praise of the dilettante",
+    author: "Jay Miller",
+    venue: "Aeon",
+    year: 2026,
+    url: "https://aeon.co/essays/why-the-dilettante-is-the-anti-hero-of-our-over-optimised-age",
+    mins: 16,
+    kind: "philosophy",
+    lean: "j",
+    added: "2026-12-01",
+    accent: "#D98324",
+    art: '<svg viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg"><g stroke="var(--accent)" stroke-linecap="round" stroke-linejoin="round" fill="none"><circle cx="30" cy="44" r="13" stroke-width="2.3"/><rect x="48" y="22" width="22" height="22" rx="2" stroke-width="2.2" opacity=".9"/><path d="M100 26 L110 44 L90 44 Z" stroke-width="2.1" opacity=".8"/><rect x="58" y="56" width="22" height="22" rx="11" stroke-width="2.1" opacity=".72"/><path d="M38 96 A13 13 0 0 1 64 96" stroke-width="2.1" opacity=".62"/><path d="M2 54 C12 42 20 49 30 45 C42 40 47 31 58 33 C68 35 73 44 81 42 C90 40 93 31 101 35 C110 39 108 50 98 56 C87 62 77 56 69 64 C59 74 62 86 52 93 C42 100 28 95 20 100 C13 104 10 110 7 115" stroke-width="1.5" stroke-dasharray="5 5" opacity=".5"/><circle cx="3" cy="54" r="2" stroke-width="1.6" opacity=".6"/></g></svg>',
+    excerpt: "Why, of all people, defend the dilettante? An amateur at best, a flighty rascal at worst: why take an interest in someone whose own interests are never more than a passing hobby?",
+    note: "Miller sets out to rehabilitate a word, and the pleasure of it is how much intellectual history turns out to be sitting behind an insult. Goethe and Schiller left an unfinished 1799 essay tabulating the advantages and the harms of dilettantism; Adorno dismissed the dilettante in 1929 as someone “unable to establish any standards”, and then conceded that the serious critic needs one around in order to prove to himself that he isn't one. Against that, Miller assembles the dilettante out of Kierkegaard's rotation of crops and Nietzsche's light-footed free spirit — someone who goes genuinely deep into an interest and then leaves before it can harden into an identity, which he argues is abundance rather than deficiency. It stays concrete throughout, from a no-drop Tuesday night cycling group in Asheville to the orchid thief in Adaptation dropping a consuming passion for tropical fish between one sentence and the next, and it lands on a quiet case against the pressure to pick a lane and stay in it."
   }
 ];
