@@ -3188,5 +3188,53 @@ const PICKS = [
     art: '<svg viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg"><g stroke="var(--accent)" stroke-linecap="round" stroke-linejoin="round" fill="none"><rect x="12" y="80" width="30" height="7" rx="1" stroke-width="1.8" opacity=".9"/><rect x="14" y="68" width="26" height="7" rx="1" stroke-width="1.7" opacity=".7"/><rect x="16" y="56" width="22" height="7" rx="1" stroke-width="1.6" opacity=".55"/><rect x="18" y="44" width="18" height="7" rx="1" stroke-width="1.5" opacity=".4"/><rect x="78" y="80" width="30" height="7" rx="1" stroke-width="1.8" opacity=".9"/><rect x="80" y="68" width="26" height="7" rx="1" stroke-width="1.7" opacity=".7"/><rect x="82" y="56" width="22" height="7" rx="1" stroke-width="1.6" opacity=".55"/><rect x="84" y="44" width="18" height="7" rx="1" stroke-width="1.5" opacity=".4"/><path d="M44 36 C54 24 66 24 76 36" stroke-width="2" opacity=".85"/><path d="M76 36 L70 33" stroke-width="1.8" opacity=".85"/><path d="M76 36 L73 42" stroke-width="1.8" opacity=".85"/><path d="M76 52 C66 64 54 64 44 52" stroke-width="2" opacity=".85"/><path d="M44 52 L50 55" stroke-width="1.8" opacity=".85"/><path d="M44 52 L47 46" stroke-width="1.8" opacity=".85"/><path d="M60 14 V22" stroke-width="1.5" opacity=".5"/><path d="M60 96 V108" stroke-width="1.4" opacity=".38"/><path d="M48 104 H72" stroke-width="1.3" opacity=".28"/><circle cx="60" cy="44" r="2.2" stroke-width="1.6" opacity=".5"/></g></svg>',
     excerpt: "According to an Economist editorial, “AI is breaking the British state” by making it too easy to file complaints, demands and appeals, which will “drown the state” with “demands as well-crafted as a first-class lawyer’s”.",
     note: "The Economist’s complaint, which Doctorow quotes at the top, is that AI is breaking the British state by making ordinary citizens too good at filing appeals, and its proposed remedy is to trim the procedural rights that let people complain in the first place. What follows is a tight chain of escalation logic: Henry Farrell’s robo-bureaucrats against robo-lawyers, Alan Moore’s Abelard Snazz solving every problem by inventing a worse one, American health insurers denying claims at machine speed while patients learn to answer at machine speed, and Dan Davies on how defensive rules written to stop the worst case end up pricing out the ordinary one. The precedents Doctorow reaches for are spam filtering and content moderation, where each new defensive layer bought a stronger counter-move and nobody ever finished ahead. It closes on Stafford Beer’s observation that an institution organised around preventing abuse will eventually stop delivering the thing it was built to deliver, which reads as satire right up until you have spent an afternoon on hold with one."
+  },
+  {
+    n: 201,
+    title: "The First Sally (A), or Trurl's Electronic Bard",
+    author: "Stanisław Lem",
+    venue: "The Cyberiad",
+    year: 1965,
+    url: "https://electricliterature.com/wp-content/uploads/2017/11/Trurls-Electronic-Bard.pdf",
+    mins: 22,
+    kind: "fiction",
+    lean: "b",
+    added: "2026-12-05",
+    accent: "#B08D57",
+    art: '<svg viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg"><g stroke="var(--accent)" stroke-width="2.5"><rect x="18" y="34" width="46" height="52" rx="3"/><circle cx="41" cy="52" r="9"/><path d="M30 72 H52"/></g><g stroke="var(--accent)" stroke-width="2"><path d="M70 44 H102" opacity=".9"/><path d="M70 54 H96" opacity=".75"/><path d="M70 64 H104" opacity=".6"/><path d="M70 74 H88" opacity=".45"/><path d="M70 84 H99" opacity=".3"/></g><path d="M64 60 H70" stroke="var(--accent)" stroke-width="2.5"/></svg>',
+    excerpt: "First of all, to avoid any possible misunderstanding, we should state that this was, strictly speaking, a sally to nowhere.",
+    note: "Trurl the constructor sets out to build a machine that writes poetry, and finds that the specification keeps expanding until he has had to model most of a civilization's experience first — a comedy of scope creep that escalates gloriously, and then succeeds. What follows is sharper than the setup promises: human poets arrive to protest, the machine out-writes them, and the story keeps asking, with a perfectly straight face, what exactly was supposed to be missing from verse produced by a box of wiring. Michael Kandel's translation makes Lem's puns and pastiche land in English, which is its own small miracle. Written in 1965, and still the funniest and most unsettling fable about building a language machine and then arguing with it."
+  },
+  {
+    n: 202,
+    title: "Inside the Conservative Takeover of the University of Texas",
+    author: "Forrest Wilder",
+    venue: "Texas Monthly",
+    year: 2026,
+    url: "https://www.texasmonthly.com/news-politics/university-of-texas-conservative-takeover/",
+    mins: 27,
+    kind: "journalism",
+    lean: "j",
+    added: "2026-12-05",
+    accent: "#3D348B",
+    art: '<svg viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg"><g stroke="var(--accent)" stroke-width="2.5"><path d="M14 44 L60 18 L106 44"/><path d="M14 52 H106"/><path d="M12 100 H108"/><path d="M28 52 V100"/><path d="M52 52 V100"/><path d="M100 52 V100"/></g><path d="M76 52 V100" stroke="var(--accent)" stroke-width="2.5" stroke-dasharray="5 5" opacity=".5"/><path d="M62 68 L94 88" stroke="var(--accent)" stroke-width="2" opacity=".8"/></svg>',
+    excerpt: "It’s about 1,600 miles from Laredo to Detroit—a long haul by any measure.",
+    note: "A reported account of how a flagship public university was brought to heel: regents, donors, new legislation, and the patient replacement of people who said no with people who said yes. Wilder enters through a former long-haul trucker who made it to Austin, which keeps a person in the frame while the machinery grinds behind him. The dread is procedural rather than dramatic — nobody stages a coup, they hold meetings and fill vacancies — and that is precisely what makes it hard to look away from. Institutional capture reported closely enough to watch it happen."
+  },
+  {
+    n: 203,
+    title: "What Makes Humans Stupid",
+    author: "David C. Krakauer",
+    venue: "Nautilus",
+    year: 2026,
+    url: "https://nautil.us/what-makes-humans-stupid-1282459/",
+    mins: 15,
+    kind: "essay",
+    lean: "a",
+    added: "2026-12-05",
+    accent: "#0F8B8D",
+    art: '<svg viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg"><g stroke="var(--accent)" stroke-width="2"><path d="M22 30 L58 46"/><path d="M58 46 L96 32"/><path d="M22 30 L30 74"/><path d="M96 32 L92 76"/></g><g stroke="var(--accent)" stroke-width="2.5"><circle cx="22" cy="30" r="5"/><circle cx="58" cy="46" r="5"/><circle cx="96" cy="32" r="5"/></g><g stroke="var(--accent)" stroke-width="2.5" opacity=".85"><circle cx="30" cy="74" r="5"/><circle cx="60" cy="96" r="5"/><circle cx="92" cy="76" r="5"/><path d="M30 74 L60 96"/><path d="M60 96 L92 76"/><path d="M92 76 L30 74"/></g></svg>',
+    excerpt: "I have never heard a rock described as stupid. And the same would be true of a river, a hurricane, and even a thermostat.",
+    note: "Krakauer's argument is that stupidity is not an absence of thought but an active accomplishment: a rock cannot be stupid, and neither can a thermostat, because you need a mind of some sophistication before the failure is even available to you. He separates it cleanly from ignorance, which merely lacks an answer, and from honest error, and arrives at the dangerous variety — full intellectual power aimed in the wrong direction, a sound theory imported into a domain it does not fit, Project Cybersyn trying to run an economy as though it were a thermostat after all. The last movement turns to language models, which are fluent by construction and therefore built to manufacture exactly the failure he has been describing, and to the prospect of an age of “super-stupidity.” Short, precisely argued, and a genuinely new instrument to think with."
   }
 ];
