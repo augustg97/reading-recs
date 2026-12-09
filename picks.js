@@ -3236,5 +3236,53 @@ const PICKS = [
     art: '<svg viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg"><g stroke="var(--accent)" stroke-width="2"><path d="M22 30 L58 46"/><path d="M58 46 L96 32"/><path d="M22 30 L30 74"/><path d="M96 32 L92 76"/></g><g stroke="var(--accent)" stroke-width="2.5"><circle cx="22" cy="30" r="5"/><circle cx="58" cy="46" r="5"/><circle cx="96" cy="32" r="5"/></g><g stroke="var(--accent)" stroke-width="2.5" opacity=".85"><circle cx="30" cy="74" r="5"/><circle cx="60" cy="96" r="5"/><circle cx="92" cy="76" r="5"/><path d="M30 74 L60 96"/><path d="M60 96 L92 76"/><path d="M92 76 L30 74"/></g></svg>',
     excerpt: "I have never heard a rock described as stupid. And the same would be true of a river, a hurricane, and even a thermostat.",
     note: "Krakauer's argument is that stupidity is not an absence of thought but an active accomplishment: a rock cannot be stupid, and neither can a thermostat, because you need a mind of some sophistication before the failure is even available to you. He separates it cleanly from ignorance, which merely lacks an answer, and from honest error, and arrives at the dangerous variety — full intellectual power aimed in the wrong direction, a sound theory imported into a domain it does not fit, Project Cybersyn trying to run an economy as though it were a thermostat after all. The last movement turns to language models, which are fluent by construction and therefore built to manufacture exactly the failure he has been describing, and to the prospect of an age of “super-stupidity.” Short, precisely argued, and a genuinely new instrument to think with."
+  },
+  {
+    n: 204,
+    title: "Project Cybersyn: Chile's Radical Experiment in Cybernetic Socialism",
+    author: "Eden Medina",
+    venue: "The MIT Press Reader",
+    year: 2023,
+    url: "https://thereader.mitpress.mit.edu/project-cybersyn-chiles-radical-experiment-in-cybernetic-socialism/",
+    mins: 19,
+    kind: "essay",
+    lean: "a",
+    added: "2026-12-09",
+    accent: "#D64933",
+    art: '<svg viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg"><circle cx="60" cy="60" r="12" stroke="var(--accent)" stroke-width="2.5"/><g stroke="var(--accent)" stroke-width="2.5"><circle cx="60" cy="20" r="6"/><circle cx="94" cy="40" r="6"/><circle cx="94" cy="80" r="6"/><circle cx="60" cy="100" r="6"/><circle cx="26" cy="80" r="6"/><circle cx="26" cy="40" r="6"/></g><g stroke="var(--accent)" stroke-width="2" opacity=".75"><path d="M60 26 V48"/><path d="M89 43 L71 54"/><path d="M89 77 L71 66"/><path d="M60 94 V72"/><path d="M31 77 L49 66"/></g><path d="M31 43 L49 54" stroke="var(--accent)" stroke-width="2" stroke-dasharray="4 4" opacity=".5"/></svg>',
+    excerpt: "On September 11, 1973, Chile’s first democratically elected Socialist president, Salvador Allende, delivered his final radio broadcast shortly after 9 a.m. By noon Hawker Hunter jet fighters were firing rockets at the presidential palace.",
+    note: "In July 1971 a young Chilean engineer named Fernando Flores wrote to the British cybernetician Stafford Beer, and out of that letter came an attempt to steer a nationalized economy in something close to real time. Project Cybersyn's great improvisation was its hardware: not a bank of computers, which Chile did not have, but a repurposed network of telex machines carrying daily production figures from the factories toward the center. Medina is scrupulous about the distance between the diagram and the shop floor — what the system actually did, what it only promised, and how a theory of organizations borrowed from the nervous system met strikes, shortages and a government running out of time. Then the jets come over the presidential palace on the morning of September 11, 1973, and the apparatus built to govern the future is inherited by people with other uses for it."
+  },
+  {
+    n: 205,
+    title: "Inside voice: what can our thoughts reveal about the nature of consciousness?",
+    author: "Michael Pollan",
+    venue: "The Guardian",
+    year: 2026,
+    url: "https://www.theguardian.com/science/2026/feb/19/inside-voice-what-can-our-thoughts-reveal-about-the-nature-of-consciousness",
+    mins: 20,
+    kind: "essay",
+    lean: "b",
+    added: "2026-12-09",
+    accent: "#8E7CC3",
+    art: '<svg viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M96 60 C96 36 80 20 60 20 C40 20 24 36 24 60 C24 80 36 94 52 96 L52 104" stroke="var(--accent)" stroke-width="2.5" stroke-linecap="round"/><path d="M80 60 C80 46 72 38 60 38 C48 38 40 46 40 60 C40 70 46 76 54 78" stroke="var(--accent)" stroke-width="2.5" stroke-linecap="round"/><circle cx="62" cy="60" r="5" stroke="var(--accent)" stroke-width="2.5"/><g stroke="var(--accent)" stroke-width="2" stroke-linecap="round" opacity=".6"><path d="M70 78 H78"/><path d="M70 88 H86"/><path d="M70 98 H74"/></g></svg>',
+    excerpt: "What was I thinking? This is not as easy or straightforward a question as I would have thought.",
+    note: "Pollan went around wearing a beeper wired to an earpiece that fired a sharp note into his left ear at random hours, each one a cue to write down whatever had just been passing through his head. The method is descriptive experience sampling, built by a psychologist named Russell T. Hurlburt who has been running it for his entire fifty-year career, and the findings are unsettling in a quiet way: fewer than a quarter of the samples Hurlburt has gathered contain any inner speech at all, and another fifth are “unsymbolised” thought, complete thoughts made of neither words nor images. What opens as science writing becomes a problem in the philosophy of mind, because the only instrument available for inspecting consciousness is consciousness, and it turns out to report on itself with wholly unearned confidence. The prose is as companionable as Pollan's always is, which is what makes the vertigo at the center land."
+  },
+  {
+    n: 206,
+    title: "The Pallet Truck",
+    author: "Douglas Goodman",
+    venue: "The Forge Literary Magazine",
+    year: 2026,
+    url: "https://forgelitmag.com/2026/11/30/the-pallet-truck/",
+    mins: 9,
+    kind: "memoir",
+    lean: "j",
+    added: "2026-12-09",
+    accent: "#6B7A8F",
+    art: '<svg viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg"><g stroke="var(--accent)" stroke-width="2.5"><path d="M18 62 H84"/><path d="M18 74 H84"/><path d="M30 40 H78 V62"/><path d="M30 40 V62"/><path d="M84 62 V26"/></g><g stroke="var(--accent)" stroke-width="2.5"><circle cx="26" cy="86" r="7"/><circle cx="74" cy="86" r="7"/></g><path d="M12 104 H56 V96" stroke="var(--accent)" stroke-width="2" stroke-dasharray="5 5" opacity=".55"/><rect x="92" y="90" width="18" height="18" rx="3" stroke="var(--accent)" stroke-width="2" opacity=".8"/></svg>',
+    excerpt: "I pumped the handle and the weight rose. The load hung there, obedient to a small valve hidden in the iron.",
+    note: "In 2003 Douglas Goodman was a material handler at a cardboard plant outside Omaha, and the subject of his essay is a hand-operated pallet truck: loud, heavy, unlogged, and therefore the one object on the floor that could buy a man ten unaccounted minutes. Management could not name what was wrong with it in any language it owned, so it padlocked the thing in view of the lunchroom like a defendant awaiting trial, called it a “vector of inefficiency,” and replaced it with an autonomous mobile robot that never tired and logged itself. The turn is beautiful and very quiet — the crew discovers that a machine built to eliminate misuse can still be misused by obedience — and the last line, from a man who went on to write the rules machines follow, lands like a door shutting. Terse, funny, and exact about the difference between time that is yours and time that has been purchased."
   }
 ];
