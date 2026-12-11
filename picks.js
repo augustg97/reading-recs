@@ -3284,5 +3284,53 @@ const PICKS = [
     art: '<svg viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg"><g stroke="var(--accent)" stroke-width="2.5"><path d="M18 62 H84"/><path d="M18 74 H84"/><path d="M30 40 H78 V62"/><path d="M30 40 V62"/><path d="M84 62 V26"/></g><g stroke="var(--accent)" stroke-width="2.5"><circle cx="26" cy="86" r="7"/><circle cx="74" cy="86" r="7"/></g><path d="M12 104 H56 V96" stroke="var(--accent)" stroke-width="2" stroke-dasharray="5 5" opacity=".55"/><rect x="92" y="90" width="18" height="18" rx="3" stroke="var(--accent)" stroke-width="2" opacity=".8"/></svg>',
     excerpt: "I pumped the handle and the weight rose. The load hung there, obedient to a small valve hidden in the iron.",
     note: "In 2003 Douglas Goodman was a material handler at a cardboard plant outside Omaha, and the subject of his essay is a hand-operated pallet truck: loud, heavy, unlogged, and therefore the one object on the floor that could buy a man ten unaccounted minutes. Management could not name what was wrong with it in any language it owned, so it padlocked the thing in view of the lunchroom like a defendant awaiting trial, called it a “vector of inefficiency,” and replaced it with an autonomous mobile robot that never tired and logged itself. The turn is beautiful and very quiet — the crew discovers that a machine built to eliminate misuse can still be misused by obedience — and the last line, from a man who went on to write the rules machines follow, lands like a door shutting. Terse, funny, and exact about the difference between time that is yours and time that has been purchased."
+  },
+  {
+    n: 207,
+    title: "The Paperboy’s Secret",
+    author: "Peter Hessler",
+    venue: "The New Yorker",
+    year: 2026,
+    url: "https://www.newyorker.com/magazine/2026/06/08/the-paperboys-secret",
+    mins: 47,
+    kind: "memoir",
+    lean: "j",
+    added: "2026-12-11",
+    accent: "#B5792B",
+    art: '<svg viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg"><g stroke="var(--accent)" stroke-width="2.5"><rect x="14" y="16" width="24" height="18" rx="2"/><rect x="82" y="16" width="24" height="18" rx="2"/></g><g stroke="var(--accent)" stroke-width="2" opacity=".45"><path d="M20 22 H32"/><path d="M20 28 H32"/><path d="M88 22 H100"/><path d="M88 28 H100"/></g><path d="M8 108 C30 100 40 80 64 70 C84 62 98 54 110 40" stroke="var(--accent)" stroke-width="2" stroke-dasharray="6 6" opacity=".6"/><g transform="rotate(-10 60 86)" stroke="var(--accent)" stroke-width="2.5"><rect x="40" y="72" width="40" height="28" rx="2"/><path d="M40 82 H80"/></g><circle cx="26" cy="92" r="5" stroke="var(--accent)" stroke-width="2.5" opacity=".8"/></svg>',
+    excerpt: "My first job in journalism—long before I knew that I wanted to write, and decades before I became a foreign correspondent—was delivering newspapers for the Columbia Missourian.",
+    note: "Hessler’s first job in journalism was a Columbia Missourian paper route he started walking in the dark at the age of nine, and he reconstructs it out of the archive of the paper itself — Carrier of the Month announcements, mayoral proclamations, the circulation department’s envelopes promising that proper and punctual delivery builds big profits for you. Running underneath that fond inventory is the secret of the title: a customer on the route, a retired city clerk, who slipped quarters into a boy’s pocket and used the gesture as cover for abuse, and the sunlit afternoon in 1982 when Hessler’s father asked him directly whether anything had happened and he said no. What makes the piece extraordinary is its method — the grown reporter goes back through the clippings and the court coverage of his own case and finds a detective assuring the public that nobody was harmed, a Dear Abby column instructing women to tape over the peepholes themselves, and a vocabulary with no word yet for grooming. It is a memoir that turns into an account of how institutions, the press very much included, can look straight at something and file it on page seven."
+  },
+  {
+    n: 208,
+    title: "The Secret Life of the NBA’s Most Mysterious Blogger",
+    author: "James Herbert",
+    venue: "The Ringer",
+    year: 2026,
+    url: "https://www.theringer.com/2026/11/11/nba/bob-windrem-netsdaily-brooklyn-nets-blogger",
+    mins: 23,
+    kind: "profile",
+    lean: "b",
+    added: "2026-12-11",
+    accent: "#2F6B4F",
+    art: '<svg viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg"><circle cx="46" cy="46" r="28" stroke="var(--accent)" stroke-width="2.5"/><circle cx="76" cy="46" r="28" stroke="var(--accent)" stroke-width="2.5" stroke-dasharray="6 5" opacity=".7"/><circle cx="61" cy="46" r="5" stroke="var(--accent)" stroke-width="2.5"/><g stroke="var(--accent)" stroke-width="2" stroke-linecap="round" opacity=".7"><path d="M22 92 H98"/><path d="M22 101 H72"/><path d="M22 110 H88"/></g></svg>',
+    excerpt: "On the morning of September 11, 2001, Bob Windrem’s head was spinning as he got off a New Jersey Transit train at Penn Station.",
+    note: "For forty years Bob Windrem was a senior investigative producer at NBC News: nuclear nonproliferation, Chernobyl, cartel violence, the CIA sources who fed Tom Brokaw early word on the morning of September 11, an undercover trip to Johannesburg that helped expose Israel’s part in South Africa’s missile program. For twenty-two of those years he was also, under the name “Net Income,” the internet’s most prolific Brooklyn Nets blogger — a pseudonym he adopted because he wasn’t sure how his employer would feel about it. Herbert holds both halves up at once and lets the overlap do the work: a man who has been shouted at by the Iranian Revolutionary Guard is serenely unbothered by a mean reply, and he turns hard-news sourcing on the lobbying filings of a team’s front office. It doubles as a history of a vanished stratum of the web — the message boards that predated Deadspin and TrueHoop — narrated by someone who never once agreed to treat it as a hobby."
+  },
+  {
+    n: 209,
+    title: "Connection Without Presence: AI & the “Death of Man”",
+    author: "Joseph Tanke",
+    venue: "Dædalus",
+    year: 2026,
+    url: "https://www.amacad.org/daedalus/connection-without-presence-ai-death-of-man",
+    mins: 9,
+    kind: "philosophy",
+    lean: "a",
+    added: "2026-12-11",
+    accent: "#8C2F39",
+    art: '<svg viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg"><g stroke="var(--accent)" stroke-width="2" opacity=".55"><path d="M50 14 V106"/><path d="M60 14 V106"/><path d="M70 14 V106"/><path d="M50 34 H70"/><path d="M50 54 H70"/><path d="M50 74 H70"/><path d="M50 94 H70"/></g><g stroke="var(--accent)" stroke-width="2.5"><circle cx="26" cy="46" r="10"/><path d="M12 94 C12 78 18 68 26 68 C34 68 40 78 40 94"/></g><g stroke="var(--accent)" stroke-width="2.5" stroke-dasharray="5 5" opacity=".6"><circle cx="94" cy="46" r="10"/><path d="M80 94 C80 78 86 68 94 68 C102 68 108 78 108 94"/></g></svg>',
+    excerpt: "A nurse named Fiona is dismissed by her therapist for failing to make progress drawing boundaries in the context of a romantic relationship.",
+    note: "Tanke takes one Laura van den Berg short story — a nurse fired by her therapist, who downloads a chatbot to take the therapist’s place and begins quietly wishing her boyfriend out of existence — and reads it as an allegory of what the chatbot does to the person using it. His name for the thing is “connection without presence”: the pleasure of being heard with the other person subtracted, intimacy minus the friction that makes it intimacy. He then runs the story through Foucault and arrives somewhere genuinely unnerving, at the chatbot as a confessional in which the speaker whispers a wish to disappear and is taught to enjoy the submission, and at AI as an anthropological revolution wearing a technological one’s clothes. Short, dense, and unusually disciplined for philosophy of this kind — it never strays far from the fiction it came from, which is the point of the Dædalus issue it sits in, where eight novelists were asked to imagine life under AI and then philosophers and engineers were asked to answer them."
   }
 ];
