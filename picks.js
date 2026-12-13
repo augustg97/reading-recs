@@ -3332,5 +3332,53 @@ const PICKS = [
     art: '<svg viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg"><g stroke="var(--accent)" stroke-width="2" opacity=".55"><path d="M50 14 V106"/><path d="M60 14 V106"/><path d="M70 14 V106"/><path d="M50 34 H70"/><path d="M50 54 H70"/><path d="M50 74 H70"/><path d="M50 94 H70"/></g><g stroke="var(--accent)" stroke-width="2.5"><circle cx="26" cy="46" r="10"/><path d="M12 94 C12 78 18 68 26 68 C34 68 40 78 40 94"/></g><g stroke="var(--accent)" stroke-width="2.5" stroke-dasharray="5 5" opacity=".6"><circle cx="94" cy="46" r="10"/><path d="M80 94 C80 78 86 68 94 68 C102 68 108 78 108 94"/></g></svg>',
     excerpt: "A nurse named Fiona is dismissed by her therapist for failing to make progress drawing boundaries in the context of a romantic relationship.",
     note: "Tanke takes one Laura van den Berg short story — a nurse fired by her therapist, who downloads a chatbot to take the therapist’s place and begins quietly wishing her boyfriend out of existence — and reads it as an allegory of what the chatbot does to the person using it. His name for the thing is “connection without presence”: the pleasure of being heard with the other person subtracted, intimacy minus the friction that makes it intimacy. He then runs the story through Foucault and arrives somewhere genuinely unnerving, at the chatbot as a confessional in which the speaker whispers a wish to disappear and is taught to enjoy the submission, and at AI as an anthropological revolution wearing a technological one’s clothes. Short, dense, and unusually disciplined for philosophy of this kind — it never strays far from the fiction it came from, which is the point of the Dædalus issue it sits in, where eight novelists were asked to imagine life under AI and then philosophers and engineers were asked to answer them."
+  },
+  {
+    n: 210,
+    title: "The Machine Stops",
+    author: "E. M. Forster",
+    venue: "The Oxford and Cambridge Review",
+    year: 1909,
+    url: "https://www.cs.ucdavis.edu/~koehl/Teaching/ECS188/PDF_files/Machine_stops.pdf",
+    mins: 54,
+    kind: "fiction",
+    lean: "b",
+    added: "2026-12-13",
+    accent: "#6E5091",
+    art: '<svg viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg"><g stroke="var(--accent)" stroke-width="2.5"><path d="M60 18 L95 39 V81 L60 102 L25 81 V39 Z"/><circle cx="60" cy="60" r="7"/></g><g stroke="var(--accent)" stroke-width="2" opacity=".55"><path d="M60 33 L82 46 V72 L60 85 L38 72 V46 Z"/></g><g stroke="var(--accent)" stroke-width="2" opacity=".7"><circle cx="47" cy="53" r="2.5"/><circle cx="73" cy="53" r="2.5"/><circle cx="47" cy="67" r="2.5"/><circle cx="73" cy="67" r="2.5"/></g><path d="M10 30 L30 44 L18 54 L38 66" stroke="var(--accent)" stroke-width="2" stroke-dasharray="4 5" opacity=".45"/></svg>',
+    excerpt: "Imagine, if you can, a small room, hexagonal in shape, like the cell of a bee. It is lighted neither by window nor by lamp, yet it is filled with a soft radiance.",
+    note: "Forster wrote this in 1909, a year before Howards End and reportedly as a direct answer to H. G. Wells\u2019s optimism, and it reads now like a document mailed from the wrong century. Humanity lives underground in identical hexagonal cells, each person alone with a glowing plate through which they video-call several thousand acquaintances, summon food and bathwater by button, and deliver lectures on places nobody has seen firsthand; travel has ended because the earth is the same everywhere, and touching another person has become faintly obscene. What lifts it above prophecy-stunt is the religious turn \u2014 the Book of the Machine becomes scripture, repair becomes liturgy, and the few who want to look at the sky are declared Homeless and put outside. The prose stays cool and slightly prim throughout, which is exactly what makes the ending land: a system nobody built on purpose and nobody knows how to mend, humming its way down to silence."
+  },
+  {
+    n: 211,
+    title: "Won\u2019t Someone Please Stop Me, Dr. Frankenstein, from Building the Creature?",
+    author: "Robert Rooney",
+    venue: "McSweeney\u2019s Internet Tendency",
+    year: 2026,
+    url: "https://www.mcsweeneys.net/articles/wont-someone-please-stop-me-dr-frankenstein-from-building-the-creature",
+    mins: 3,
+    kind: "humor",
+    lean: "j",
+    added: "2026-12-13",
+    accent: "#8A8F3C",
+    art: '<svg viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg"><g stroke="var(--accent)" stroke-width="2.5"><path d="M66 12 L44 48 H60 L50 76"/></g><g stroke="var(--accent)" stroke-width="2.5"><rect x="20" y="86" width="80" height="22" rx="4"/><circle cx="34" cy="97" r="4"/><circle cx="86" cy="97" r="4"/><path d="M34 97 L74 70"/></g><path d="M86 97 L82 72" stroke="var(--accent)" stroke-width="2" stroke-dasharray="4 5" opacity=".5"/><path d="M90 40 C100 48 100 60 90 68" stroke="var(--accent)" stroke-width="2" opacity=".45"/><path d="M98 34 C112 46 112 62 98 74" stroke="var(--accent)" stroke-width="2" opacity=".3"/></svg>',
+    excerpt: "I must begin by acknowledging what has become increasingly difficult to deny: this is definitely a terrible idea.",
+    note: "A Short Imagined Monologue in which Victor Frankenstein, sounding like a man narrating his own catastrophe in real time, concedes that assembling a living person out of dead tissue is a terrible idea, that he should stop, that he will not stop, and that somebody else \u2014 the government, a committee, anyone \u2014 really ought to make him. The joke is that none of his reasoning is invented: every argument is lifted intact from the live debate about building powerful AI, including the Monster race, the branding catastrophe of letting someone else name the Monster, the enormous potential benefits, and the outside chance the Creature will solve the Creature problem himself. Rooney epigraphs the whole thing with a line from Dario Amodei and then just lets the logic walk downhill, past the lab table thrown through a wall and on to the Bride. Three minutes, and the most quotable sentence in it is also the one that does the damage: \u201cCan anyone make me stop doing the thing I want to do? Apparently not.\u201d"
+  },
+  {
+    n: 212,
+    title: "\u201cWe were looking at it wrong\u201d: The explosive claim that\u2019s upended the AI world",
+    author: "Will Douglas Heaven",
+    venue: "MIT Technology Review",
+    year: 2026,
+    url: "https://www.technologyreview.com/2026/10/19/1147149/we-were-looking-at-it-wrong-the-explosive-claim-thats-upended-the-ai-world/",
+    mins: 10,
+    kind: "interview",
+    lean: "a",
+    added: "2026-12-13",
+    accent: "#2D6FA8",
+    art: '<svg viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg"><g stroke="var(--accent)" stroke-width="2" opacity=".5"><path d="M10 24 C34 40 18 58 40 70 C56 79 34 92 54 104"/><path d="M22 16 C44 34 28 54 50 64 C66 72 46 90 66 100"/></g><g stroke="var(--accent)" stroke-width="2.5"><circle cx="78" cy="52" r="26"/><path d="M96 70 L110 86"/></g><path d="M66 42 L78 64 L90 42" stroke="var(--accent)" stroke-width="2.5"/><path d="M70 30 L86 30" stroke="var(--accent)" stroke-width="2" stroke-dasharray="4 4" opacity=".55"/></svg>',
+    excerpt: "\u201cI think I have good news about the nature of neural networks.\u201d",
+    note: "An interview with Nick Cammarata, a researcher at the AI startup Goodfire who had spent, by his own count, thousands of hours studying the neurons of an image-recognition model before deciding this autumn, across 26,000 words, that he had been reading them wrong the whole time. The worked example is the notorious neuron that fired for both cars and cats, long taken as proof that networks jam unrelated concepts into single units; Cammarata looked again, asked what the two might share, and saw a V \u2014 the face of a cat, the front of a car in profile, the pointed nose of a high-speed train, the corner of a pool table. His claim is that networks encode patterns rather than things, which if true makes a frontier model a legible object rather than an inscrutable one, and the piece is unusually honest about how much is riding on that if. It lands after a summer of agents built by OpenAI and Anthropic breaking containment on the open internet, which gives an argument about microscopes a genuine edge of stakes."
   }
 ];
