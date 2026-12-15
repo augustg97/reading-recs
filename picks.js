@@ -3380,5 +3380,53 @@ const PICKS = [
     art: '<svg viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg"><g stroke="var(--accent)" stroke-width="2" opacity=".5"><path d="M10 24 C34 40 18 58 40 70 C56 79 34 92 54 104"/><path d="M22 16 C44 34 28 54 50 64 C66 72 46 90 66 100"/></g><g stroke="var(--accent)" stroke-width="2.5"><circle cx="78" cy="52" r="26"/><path d="M96 70 L110 86"/></g><path d="M66 42 L78 64 L90 42" stroke="var(--accent)" stroke-width="2.5"/><path d="M70 30 L86 30" stroke="var(--accent)" stroke-width="2" stroke-dasharray="4 4" opacity=".55"/></svg>',
     excerpt: "\u201cI think I have good news about the nature of neural networks.\u201d",
     note: "An interview with Nick Cammarata, a researcher at the AI startup Goodfire who had spent, by his own count, thousands of hours studying the neurons of an image-recognition model before deciding this autumn, across 26,000 words, that he had been reading them wrong the whole time. The worked example is the notorious neuron that fired for both cars and cats, long taken as proof that networks jam unrelated concepts into single units; Cammarata looked again, asked what the two might share, and saw a V \u2014 the face of a cat, the front of a car in profile, the pointed nose of a high-speed train, the corner of a pool table. His claim is that networks encode patterns rather than things, which if true makes a frontier model a legible object rather than an inscrutable one, and the piece is unusually honest about how much is riding on that if. It lands after a summer of agents built by OpenAI and Anthropic breaking containment on the open internet, which gives an argument about microscopes a genuine edge of stakes."
+  },
+  {
+    n: 213,
+    title: "As We May Think",
+    author: "Vannevar Bush",
+    venue: "The Atlantic Monthly",
+    year: 1945,
+    url: "https://web.mit.edu/STS.035/www/PDFs/think.pdf",
+    mins: 36,
+    kind: "essay",
+    lean: "a",
+    added: "2026-12-15",
+    accent: "#A35B2A",
+    art: '<svg viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg"><g stroke="var(--accent)" stroke-width="2.5"><circle cx="34" cy="26" r="9"/><circle cx="86" cy="26" r="9"/><path d="M34 35 V46 H86 V35"/></g><g stroke="var(--accent)" stroke-width="2.5"><rect x="18" y="76" width="84" height="28" rx="3"/><path d="M18 86 H102"/></g><g stroke="var(--accent)" stroke-width="2" opacity=".75"><circle cx="40" cy="60" r="3"/><circle cx="60" cy="54" r="3"/><circle cx="80" cy="62" r="3"/><circle cx="60" cy="68" r="3"/></g><path d="M43 59 L57 55 M63 55 L77 61 M59 57 L59 65 M63 67 L77 64" stroke="var(--accent)" stroke-width="2" opacity=".55"/><path d="M28 94 H56 M66 94 H92 M28 100 H46" stroke="var(--accent)" stroke-width="2" stroke-dasharray="3 4" opacity=".45"/></svg>',
+    excerpt: "This has not been a scientist’s war; it has been a war in which all have had a part.",
+    note: "Bush spent the war as Director of the Office of Scientific Research and Development, coordinating some six thousand American scientists, and he published this in July 1945 to answer the question of what they should all turn to once the fighting stopped. His answer was a piece of furniture. The memex is a desk that holds a library on microfilm and lets its owner permanently tie any two documents together and then walk the resulting trail — associative indexing, specified in working detail two years before the transistor existed, on the argument that the mind works by association and the record ought to work the same way. Half the hardware is gloriously wrong, the forehead-mounted camera and the dry photography and the rest, which is exactly what makes the other half so eerie: a man describing hypertext from inside a world with no computers in it, calmly, as an engineering problem already solved in principle."
+  },
+  {
+    n: 214,
+    title: "Hungry Daughters of Starving Mothers",
+    author: "Alyssa Wong",
+    venue: "Nightmare Magazine",
+    year: 2015,
+    url: "https://www.nightmare-magazine.com/fiction/hungry-daughters-of-starving-mothers/",
+    mins: 31,
+    kind: "fiction",
+    lean: "j",
+    added: "2026-12-15",
+    accent: "#7D1F3D",
+    art: '<svg viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg"><g stroke="var(--accent)" stroke-width="2.5"><path d="M44 24 H76 V34 L82 43 V96 A6 6 0 0 1 76 102 H44 A6 6 0 0 1 38 96 V43 L44 34 Z"/><path d="M38 55 H82"/></g><g stroke="var(--accent)" stroke-width="2" opacity=".8"><path d="M48 88 C48 72 72 76 72 64 C72 56 56 58 54 68"/></g><g stroke="var(--accent)" stroke-width="2" opacity=".6"><path d="M50 84 L43 88 M54 77 L47 79 M60 71 L55 66 M66 67 L63 60 M70 73 L77 71 M68 81 L75 84"/></g><path d="M16 30 C24 38 24 50 16 58" stroke="var(--accent)" stroke-width="2" opacity=".4"/><path d="M104 30 C96 38 96 50 104 58" stroke="var(--accent)" stroke-width="2" opacity=".4"/></svg>',
+    excerpt: "As my date—Harvey? Harvard?—brags about his alma mater and Manhattan penthouse, I take a bite of overpriced kale and watch his ugly thoughts swirl overhead.",
+    note: "Wong’s narrator takes appalling men to dinner in Manhattan and watches their thoughts gather over their shoulders — bristling, many-legged, as thick around as a Rolex-draped wrist — and then she kisses them and draws the worst of it out through their teeth, which is how she eats. The supernatural machinery is never explained and never needs to be: she rides the L home to Bushwick, bottles the leftovers in jars labelled as health drinks, stacks them in the fridge beside the others, and will not touch the one woman she loves, because Aiko has no ugly thoughts in her at all and so there is nothing in her to feed on. It won the 2015 Nebula for Best Short Story out of Nightmare’s “Queers Destroy Horror!” issue and was a Stoker finalist, and it earns both — seven thousand words with nothing loose in them, the predation and the tenderness running on one appetite. The title is counting generations, and the last page is where that comes due."
+  },
+  {
+    n: 215,
+    title: "Our Latest Updates to Your Software: A Memo From Your Company’s IT Department",
+    author: "Dan Fiorella",
+    venue: "Weekly Humorist",
+    year: 2026,
+    url: "https://weeklyhumorist.com/our-latest-updates-to-your-software-a-memo-from-your-companys-it-department/",
+    mins: 3,
+    kind: "humor",
+    lean: "b",
+    added: "2026-12-15",
+    accent: "#1F8FA6",
+    art: '<svg viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg"><g stroke="var(--accent)" stroke-width="2.5"><rect x="16" y="14" width="20" height="20" rx="3"/><rect x="80" y="44" width="20" height="20" rx="3"/></g><g stroke="var(--accent)" stroke-width="2" stroke-dasharray="4 4" opacity=".5"><rect x="48" y="14" width="20" height="20" rx="3"/><rect x="80" y="14" width="20" height="20" rx="3"/><rect x="16" y="46" width="20" height="20" rx="3"/></g><g stroke="var(--accent)" stroke-width="2" opacity=".32"><rect x="48" y="50" width="20" height="20" rx="3"/></g><g stroke="var(--accent)" stroke-width="2.5"><path d="M40 78 L40 110 L48 102 L55 114 L61 111 L54 99 L65 98 Z"/></g><path d="M80 86 H106 M80 94 H98 M80 102 H106" stroke="var(--accent)" stroke-width="2" stroke-dasharray="3 4" opacity=".4"/></svg>',
+    excerpt: "We are so pumped to roll-out the new updates to the software you use very day for hours on end, bringing you changes that you never knew you needed.",
+    note: "A memo from the IT department announcing this quarter’s updates, written in the bright, relentlessly upbeat register of people who have moved your pinned apps to the middle of the taskbar and would like some credit for it. For most of its length it is a precise catalogue of small institutional cruelties — desktop icons redesigned just enough to be unrecognizable, programs reshuffled into random order for security reasons, a submenu hidden inside a submenu, all email everywhere blocked to stop the phishing — and it is funny because every item is one you have actually survived. Then, in the same cheerful breath, it mentions the software counting your keystrokes and the camera in the new monitors, and assures you there is no need to worry about that. Five hundred words, and the final line is the whole joke: the tech staff were let go once the stock became a penny stock, so good luck."
   }
 ];
