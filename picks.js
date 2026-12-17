@@ -3428,5 +3428,53 @@ const PICKS = [
     art: '<svg viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg"><g stroke="var(--accent)" stroke-width="2.5"><rect x="16" y="14" width="20" height="20" rx="3"/><rect x="80" y="44" width="20" height="20" rx="3"/></g><g stroke="var(--accent)" stroke-width="2" stroke-dasharray="4 4" opacity=".5"><rect x="48" y="14" width="20" height="20" rx="3"/><rect x="80" y="14" width="20" height="20" rx="3"/><rect x="16" y="46" width="20" height="20" rx="3"/></g><g stroke="var(--accent)" stroke-width="2" opacity=".32"><rect x="48" y="50" width="20" height="20" rx="3"/></g><g stroke="var(--accent)" stroke-width="2.5"><path d="M40 78 L40 110 L48 102 L55 114 L61 111 L54 99 L65 98 Z"/></g><path d="M80 86 H106 M80 94 H98 M80 102 H106" stroke="var(--accent)" stroke-width="2" stroke-dasharray="3 4" opacity=".4"/></svg>',
     excerpt: "We are so pumped to roll-out the new updates to the software you use very day for hours on end, bringing you changes that you never knew you needed.",
     note: "A memo from the IT department announcing this quarter’s updates, written in the bright, relentlessly upbeat register of people who have moved your pinned apps to the middle of the taskbar and would like some credit for it. For most of its length it is a precise catalogue of small institutional cruelties — desktop icons redesigned just enough to be unrecognizable, programs reshuffled into random order for security reasons, a submenu hidden inside a submenu, all email everywhere blocked to stop the phishing — and it is funny because every item is one you have actually survived. Then, in the same cheerful breath, it mentions the software counting your keystrokes and the camera in the new monitors, and assures you there is no need to worry about that. Five hundred words, and the final line is the whole joke: the tech staff were let go once the stock became a penny stock, so good luck."
+  },
+  {
+    n: 216,
+    title: "What Is It Like to Be a Cucumber?",
+    author: "Elizabeth Weil",
+    venue: "New York",
+    year: 2026,
+    url: "https://nymag.com/intelligencer/article/biologist-michael-levin-minds.html",
+    mins: 30,
+    kind: "profile",
+    lean: "b",
+    added: "2026-12-17",
+    accent: "#4B3FA0",
+    art: '<svg viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M60 12 V28 M43 18 L49 31 M77 18 L71 31" stroke="var(--accent)" stroke-width="2" opacity=".4"/><rect x="22" y="38" width="76" height="30" rx="15" stroke="var(--accent)" stroke-width="2.5"/><g stroke="var(--accent)" stroke-width="2" opacity=".55"><circle cx="38" cy="53" r="5"/><circle cx="54" cy="53" r="5"/><circle cx="70" cy="53" r="5"/><circle cx="86" cy="53" r="5"/></g><g stroke="var(--accent)" stroke-width="2" stroke-dasharray="3 4" opacity=".35"><circle cx="30" cy="89" r="9"/><circle cx="60" cy="97" r="7"/><circle cx="92" cy="87" r="11"/></g><g stroke="var(--accent)" stroke-width="2" opacity=".6"><circle cx="30" cy="89" r="2.5"/><circle cx="60" cy="97" r="2.5"/><circle cx="92" cy="87" r="2.5"/></g></svg>',
+    excerpt: "One day when Michael Levin was a boy in Moscow, he didn’t want to eat his vegetables. “You need to eat your cucumber because it’s going to be sad,” his mother said.",
+    note: "Michael Levin is a Tufts biologist with a joint appointment at Harvard who prefers the title natural philosopher, refuses to wear shirts with buttons, and dates his life’s work to the evening his mother told him in Moscow that his cucumber would be sad if he left it uneaten. Her follow-up — how would you know? — turned into a research program, and Weil’s profile follows the argument it produced: that minds are hiding in places nobody thinks to look, in a plant, in a scrap of skin, in a single cell. Strangers write to him asking him to regrow severed nerves, to cure a child’s birth defect, to “ensure a maximal sentience facilitation into the Singularity and beyond”; he tries to be nice, and he is very nice, and he is also very busy. The title is a deadpan nod to Nagel’s bat, and the piece holds that double register the whole way — the metaphysics taken entirely seriously, the man watched with affection and a dry eye."
+  },
+  {
+    n: 217,
+    title: "A History of the Future, 2025-2027",
+    author: "Rudolf Laine",
+    venue: "No Set Gauge",
+    year: 2025,
+    url: "https://www.nosetgauge.com/p/a-history-of-the-future-2025-2027",
+    mins: 36,
+    kind: "scenario",
+    lean: "a",
+    added: "2026-12-17",
+    accent: "#53606E",
+    art: '<svg viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M16 104 H104 M16 104 V20" stroke="var(--accent)" stroke-width="2.5"/><path d="M16 84 H104 M16 64 H104 M16 44 H104" stroke="var(--accent)" stroke-width="1.5" stroke-dasharray="3 5" opacity=".3"/><path d="M38 104 V20 M60 104 V20 M82 104 V20" stroke="var(--accent)" stroke-width="1.5" stroke-dasharray="3 5" opacity=".3"/><path d="M16 96 H38 V80 H60 V54 H74" stroke="var(--accent)" stroke-width="2.5"/><g stroke="var(--accent)" stroke-width="2" stroke-dasharray="4 4" opacity=".45"><path d="M74 54 L104 26"/><path d="M74 54 L104 48"/><path d="M74 54 L104 74"/></g><circle cx="74" cy="54" r="3.5" stroke="var(--accent)" stroke-width="2.5"/></svg>',
+    excerpt: "Below is part 1 of an extended scenario describing how the future might go if current trends in AI continue.",
+    note: "Laine wrote this in February 2025 and made it deliberately, almost uncomfortably specific — definite rather than indefinite, concrete guesses rather than banal generalities about trends — then walked the following years forward one at a time: reinforcement learning returning as the main engine, then coding tools, business strategy, alignment research, and the slow arrival of a government response. It is part one of three, and it reads less like a white paper than like a chapter of future history written by somebody standing inside it, with the pleasure good science fiction gives — small concrete details accumulating until a world assembles around them. Much of its window has now elapsed, which makes it the rare forecast that can actually be marked, and reading it two years on is its own quiet experiment. A Beksiński painting sits at the head of the page, which tells you the register before the first sentence does."
+  },
+  {
+    n: 218,
+    title: "Switched at Birth: How Two Men Spent 36 Years Living Each Other’s Lives",
+    author: "Brenna Ehrlich",
+    venue: "Rolling Stone",
+    year: 2026,
+    url: "https://www.rollingstone.com/culture/culture-features/switched-at-birth-1235636233/",
+    mins: 21,
+    kind: "journalism",
+    lean: "j",
+    added: "2026-12-17",
+    accent: "#B5852B",
+    art: '<svg viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg"><g stroke="var(--accent)" stroke-width="2.5"><rect x="21" y="14" width="30" height="22" rx="3"/><rect x="69" y="14" width="30" height="22" rx="3"/></g><g stroke="var(--accent)" stroke-width="2" opacity=".5"><path d="M27 23 H45 M27 30 H39 M75 23 H93 M75 30 H87"/></g><path d="M36 36 C36 62 84 62 84 102" stroke="var(--accent)" stroke-width="2.5"/><path d="M84 36 C84 62 36 62 36 102" stroke="var(--accent)" stroke-width="2.5" stroke-dasharray="6 4" opacity=".6"/><circle cx="60" cy="61" r="6" stroke="var(--accent)" stroke-width="2" opacity=".4"/><g stroke="var(--accent)" stroke-width="2.5"><circle cx="36" cy="104" r="4"/><circle cx="84" cy="104" r="4"/></g></svg>',
+    excerpt: "Jeremy Morrison and Kyle Bylin were the only babies born on a cold night in North Dakota in 1988. A DNA test taken decades later changed everything.",
+    note: "Two babies were born at Unity Medical Center in Grafton, North Dakota, on a subzero night in 1988, the only two that night, and the nurses rolled black ink on their feet and stamped the prints at the bottom of the birth certificates. One went home to a single-wide trailer and a borrowed bassinet beside his parents’ bed; the other to the family farm and a hand-cranked swing in his older brother’s room. Ehrlich builds the opening out of that symmetry, two ordinary North Dakota childhoods laid side by side and both of them loved, before a consumer DNA test taken decades later establishes that the hospital had them the wrong way round. What the piece is really after is not the error but its arithmetic — how much of a person is the family they were handed to, asked of two men who are thirty-six by the time anyone thinks to ask."
   }
 ];
