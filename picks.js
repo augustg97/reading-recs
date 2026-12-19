@@ -3476,5 +3476,53 @@ const PICKS = [
     art: '<svg viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg"><g stroke="var(--accent)" stroke-width="2.5"><rect x="21" y="14" width="30" height="22" rx="3"/><rect x="69" y="14" width="30" height="22" rx="3"/></g><g stroke="var(--accent)" stroke-width="2" opacity=".5"><path d="M27 23 H45 M27 30 H39 M75 23 H93 M75 30 H87"/></g><path d="M36 36 C36 62 84 62 84 102" stroke="var(--accent)" stroke-width="2.5"/><path d="M84 36 C84 62 36 62 36 102" stroke="var(--accent)" stroke-width="2.5" stroke-dasharray="6 4" opacity=".6"/><circle cx="60" cy="61" r="6" stroke="var(--accent)" stroke-width="2" opacity=".4"/><g stroke="var(--accent)" stroke-width="2.5"><circle cx="36" cy="104" r="4"/><circle cx="84" cy="104" r="4"/></g></svg>',
     excerpt: "Jeremy Morrison and Kyle Bylin were the only babies born on a cold night in North Dakota in 1988. A DNA test taken decades later changed everything.",
     note: "Two babies were born at Unity Medical Center in Grafton, North Dakota, on a subzero night in 1988, the only two that night, and the nurses rolled black ink on their feet and stamped the prints at the bottom of the birth certificates. One went home to a single-wide trailer and a borrowed bassinet beside his parents’ bed; the other to the family farm and a hand-cranked swing in his older brother’s room. Ehrlich builds the opening out of that symmetry, two ordinary North Dakota childhoods laid side by side and both of them loved, before a consumer DNA test taken decades later establishes that the hospital had them the wrong way round. What the piece is really after is not the error but its arithmetic — how much of a person is the family they were handed to, asked of two men who are thirty-six by the time anyone thinks to ask."
+  },
+  {
+    n: 219,
+    title: "The Inventor of the Thinking Machine Didn’t Worry. Neither Should You",
+    author: "Yuval Avnur",
+    venue: "Nautilus",
+    year: 2026,
+    url: "https://nautil.us/the-inventor-of-the-thinking-machine-didnt-worry-neither-should-you-1282097",
+    mins: 6,
+    kind: "philosophy",
+    lean: "b",
+    added: "2026-12-19",
+    accent: "#9C3A4E",
+    art: '<svg viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg"><circle cx="40" cy="42" r="22" stroke="var(--accent)" stroke-width="2.5"/><circle cx="40" cy="42" r="11" stroke="var(--accent)" stroke-width="1.5" opacity=".4"/><g stroke="var(--accent)" stroke-width="2" opacity=".5"><path d="M40 20 V26 M62 42 H56 M40 64 V58 M18 42 H24 M55 27 L51 31 M55 57 L51 53 M25 57 L29 53 M25 27 L29 31"/></g><path d="M40 42 V29" stroke="var(--accent)" stroke-width="2.5"/><path d="M86 32 C93 24 103 31 96 41 C92 46 88 49 86 53 C84 49 80 46 76 41 C69 31 79 24 86 32 Z" stroke="var(--accent)" stroke-width="2.5"/><circle cx="38" cy="94" r="10" stroke="var(--accent)" stroke-width="2.5"/><circle cx="82" cy="94" r="10" stroke="var(--accent)" stroke-width="2.5" stroke-dasharray="4 4" opacity=".55"/><path d="M48 94 H72" stroke="var(--accent)" stroke-width="2" opacity=".45"/></svg>',
+    excerpt: "We’re all worried about artificial intelligence. At my small college, professors fret mostly about the use of AI to cheat.",
+    note: "Avnur teaches philosophy at a small California college, and he begins with his own students wishing aloud in seminar that AI simply did not exist — less because it will take their jobs, though they fear that too, than because they cannot see the point of learning to write or compose or befriend anyone if a machine already does it. His answer runs through two unlikely allies. Blaise Pascal built what is often called the first calculator at nineteen, to spare his tax-collector father a mountain of figures, and concluded that machines lack a heart, which he took to be the foundation of a human life; Martin Buber, writing after the mechanized horrors of the First World War, divided every encounter into I-It and I-Thou and held that connection happens only in the second. The test case is music, and it is the most disarming passage here: Avnur is happy to be fooled halfway through a track, then hears the same notes in a flat new key the moment he learns there is nobody behind them — not snobbery, he argues, but information, since the thing that moved him was never a meeting at all."
+  },
+  {
+    n: 220,
+    title: "The Lost Mariner",
+    author: "Oliver Sacks",
+    venue: "The New York Review of Books",
+    year: 1984,
+    url: "https://www.nybooks.com/articles/1984/02/16/the-lost-mariner/",
+    mins: 24,
+    kind: "essay",
+    lean: "a",
+    added: "2026-12-19",
+    accent: "#2E6B6E",
+    art: '<svg viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M38 70 A22 22 0 0 1 82 70" stroke="var(--accent)" stroke-width="2" opacity=".7"/><path d="M26 70 A34 34 0 0 1 94 70" stroke="var(--accent)" stroke-width="2.5"/><path d="M12 70 A48 48 0 0 1 108 70" stroke="var(--accent)" stroke-width="2" stroke-dasharray="5 6" opacity=".4"/><path d="M60 70 V32" stroke="var(--accent)" stroke-width="2.5"/><path d="M60 38 L75 47" stroke="var(--accent)" stroke-width="2" opacity=".55"/><circle cx="60" cy="70" r="3.5" stroke="var(--accent)" stroke-width="2.5"/><path d="M10 88 C22 80 30 96 42 88 C54 80 62 96 74 88 C86 80 94 96 106 88" stroke="var(--accent)" stroke-width="2.5"/><path d="M10 103 C22 95 30 111 42 103 C54 95 62 111 74 103" stroke="var(--accent)" stroke-width="2" stroke-dasharray="6 5" opacity=".35"/></svg>',
+    excerpt: "You have to begin to lose your memory, if only in bits and pieces, to realize that memory is what makes our lives. Life without memory is no life at all…",
+    note: "Jimmie G. arrived at a home for the aged outside New York early in 1975 carrying a transfer note that read “helpless, demented, confused and disoriented,” and turned out to be a healthy, handsome, grey-haired forty-nine-year-old who said “Hiya, Doc!”, drew an affectionate map of his Connecticut hometown, and remembered the names of the submarines he had served on as an assistant radio operator — while being certain that the year was 1945 and that he was nineteen. Sacks published the case here in February 1984, his first piece for the Review, and it reads as philosophy some while before it reads as medicine: a man whose memory resets every few minutes has no continuous past left to be the self of, and Hume’s bundle of sensations “in a perpetual flux and movement” stops being an argument and becomes a person sitting across a desk. What keeps it from hardening into a parable is that Sacks refuses to settle it. He asks the Sisters whether Jimmie still has a soul, is told to watch him in chapel and judge for himself, and finds him at Communion wholly absorbed, held by a feeling, with no forgetting in him anywhere."
+  },
+  {
+    n: 221,
+    title: "Then They Came for the Ostriches",
+    author: "J. B. MacKinnon",
+    venue: "Harper’s Magazine",
+    year: 2026,
+    url: "https://harpers.org/archive/2026/10/then-they-came-for-the-ostriches-jb-mackinnon-paranoia-and-poultry/",
+    mins: 27,
+    kind: "journalism",
+    lean: "j",
+    added: "2026-12-19",
+    accent: "#5E7A45",
+    art: '<svg viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg"><g stroke="var(--accent)" stroke-width="2.5"><path d="M18 102 V42 M60 102 V42 M102 102 V42"/></g><g stroke="var(--accent)" stroke-width="1.5" opacity=".4"><path d="M12 54 H108 M12 70 H108 M12 86 H108"/></g><path d="M34 100 C34 78 29 63 38 55 C45 49 53 53 50 61" stroke="var(--accent)" stroke-width="2.5"/><path d="M77 100 C77 81 72 67 81 59 C88 53 96 57 93 65" stroke="var(--accent)" stroke-width="2.5"/><g stroke="var(--accent)" stroke-width="2" opacity=".7"><circle cx="48" cy="61" r="1.8"/><circle cx="91" cy="65" r="1.8"/></g><path d="M8 34 L112 23" stroke="var(--accent)" stroke-width="5" stroke-dasharray="9 7" opacity=".45"/></svg>',
+    excerpt: "It was mid-September by the time I turned off a rural highway near Edgewood, British Columbia, and onto the short dirt road to Universal Ostrich Farms.",
+    note: "MacKinnon turned off a rural highway near Edgewood, British Columbia, in mid-September and found a sleepy protest camp of tents and RVs, and a gatekeeper in elephant-print pants and a purple wizard’s cloak who gave his name only as Atari and placed himself on the political spectrum at “invisible.” Behind the wire and the quarantine tape stood several hundred ostriches — caterpillar-browed, effusively eyelashed, chasing one another with the bent-legged gait known as Groucho running — and federal agents were expected any time now to roll up and exterminate all of them. The placards read OSTRICHES LIVES MATTER and WE HAVE HERD IMMUNITY, and the camp had drawn veterans of old-growth logging blockades into the same muddy field as people who had arrived for entirely different reasons. The collision is the real subject: an agency doing an unglamorous, defensible thing by the book, in a country where enough trust has drained out of the system that a few hundred birds in a mountain valley became the place to make a stand."
   }
 ];
