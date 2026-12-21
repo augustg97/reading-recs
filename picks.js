@@ -3524,5 +3524,53 @@ const PICKS = [
     art: '<svg viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg"><g stroke="var(--accent)" stroke-width="2.5"><path d="M18 102 V42 M60 102 V42 M102 102 V42"/></g><g stroke="var(--accent)" stroke-width="1.5" opacity=".4"><path d="M12 54 H108 M12 70 H108 M12 86 H108"/></g><path d="M34 100 C34 78 29 63 38 55 C45 49 53 53 50 61" stroke="var(--accent)" stroke-width="2.5"/><path d="M77 100 C77 81 72 67 81 59 C88 53 96 57 93 65" stroke="var(--accent)" stroke-width="2.5"/><g stroke="var(--accent)" stroke-width="2" opacity=".7"><circle cx="48" cy="61" r="1.8"/><circle cx="91" cy="65" r="1.8"/></g><path d="M8 34 L112 23" stroke="var(--accent)" stroke-width="5" stroke-dasharray="9 7" opacity=".45"/></svg>',
     excerpt: "It was mid-September by the time I turned off a rural highway near Edgewood, British Columbia, and onto the short dirt road to Universal Ostrich Farms.",
     note: "MacKinnon turned off a rural highway near Edgewood, British Columbia, in mid-September and found a sleepy protest camp of tents and RVs, and a gatekeeper in elephant-print pants and a purple wizard’s cloak who gave his name only as Atari and placed himself on the political spectrum at “invisible.” Behind the wire and the quarantine tape stood several hundred ostriches — caterpillar-browed, effusively eyelashed, chasing one another with the bent-legged gait known as Groucho running — and federal agents were expected any time now to roll up and exterminate all of them. The placards read OSTRICHES LIVES MATTER and WE HAVE HERD IMMUNITY, and the camp had drawn veterans of old-growth logging blockades into the same muddy field as people who had arrived for entirely different reasons. The collision is the real subject: an agency doing an unglamorous, defensible thing by the book, in a country where enough trust has drained out of the system that a few hundred birds in a mountain valley became the place to make a stand."
+  },
+  {
+    n: 222,
+    title: "Silicon Valley Circuits",
+    author: "Hua Hsu",
+    venue: "Places Journal",
+    year: 2026,
+    url: "https://placesjournal.org/article/silicon-valley-circuits-highway-85/",
+    mins: 30,
+    kind: "essay",
+    lean: "a",
+    added: "2026-12-21",
+    accent: "#9A4418",
+    art: '<svg viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M8 108 C34 96 44 74 44 56 C44 36 58 22 82 18" stroke="var(--accent)" stroke-width="2.5"/><path d="M20 112 C46 100 56 78 56 58 C56 38 70 24 94 20" stroke="var(--accent)" stroke-width="2.5"/><path d="M14 110 C40 98 50 76 50 57 C50 37 64 23 88 19" stroke="var(--accent)" stroke-width="1.5" stroke-dasharray="5 7" opacity=".45"/><g stroke="var(--accent)" stroke-width="2" opacity=".65"><path d="M56 46 H78 V30"/><path d="M52 76 H86 V92"/></g><g stroke="var(--accent)" stroke-width="2" opacity=".85"><rect x="73" y="23" width="10" height="7"/><rect x="81" y="92" width="10" height="7"/></g><g stroke="var(--accent)" stroke-width="1.8" opacity=".5"><circle cx="20" cy="30" r="4"/><circle cx="36" cy="26" r="4"/><circle cx="18" cy="52" r="4"/><circle cx="32" cy="46" r="3"/><circle cx="16" cy="74" r="3"/></g></svg>',
+    excerpt: "In October 1994, a new, five-and-a-half-mile stretch of highway opened in California’s Santa Clara County, just south of San Francisco.",
+    note: "In October 1994 a five-and-a-half-mile stretch of asphalt opened in Santa Clara County, forty years after the first plans were drawn, and Hsu — seventeen, bored, turned out for the extra credit — walked down the on-ramp at Saratoga-Sunnyvale Road, knelt on the new roadbed and ran his fingers along the grooves cut into it. Highway 85 was the first state highway Californians ever voted to tax themselves to build, which earned it the names the Taxpayer’s Freeway and the Last Freeway, and it is also the road Jobs was riding down when he turned to Wozniak and proposed the name Apple. Hsu uses it as a cross-section: the Valley of Heart’s Delight and its apricot orchards paved into office parks, four hundred properties bought out to clear the route including a fruit stand and a roost used for pigeon racing, a school district that went from almost entirely white to a third Asian in a generation, and his own Taiwanese family arriving because friends vouched for the schools. What keeps it from softening into nostalgia is the dread running underneath — a classmate wondering aloud whether kids in Detroit or Pittsburgh once felt this smug too, and a closing walk through Coyote Valley, where Jobs first wanted to put a headquarters and where there is still nothing."
+  },
+  {
+    n: 223,
+    title: "Bitching Betty Speaks: How Talking Machines Got Their Gendered Voices",
+    author: "Sarah A. Bell",
+    venue: "The MIT Press Reader",
+    year: 2025,
+    url: "https://thereader.mitpress.mit.edu/bitching-betty-speaks-how-talking-machines-got-their-gendered-voices/",
+    mins: 11,
+    kind: "essay",
+    lean: "b",
+    added: "2026-12-21",
+    accent: "#C04A7A",
+    art: '<svg viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg"><circle cx="26" cy="60" r="6" stroke="var(--accent)" stroke-width="2.5"/><path d="M38 44 A20 20 0 0 1 38 76" stroke="var(--accent)" stroke-width="2.5"/><path d="M48 34 A32 32 0 0 1 48 86" stroke="var(--accent)" stroke-width="2" opacity=".6"/><path d="M58 24 A44 44 0 0 1 58 96" stroke="var(--accent)" stroke-width="2" stroke-dasharray="5 6" opacity=".35"/><g stroke="var(--accent)" stroke-width="2.5" stroke-linecap="round"><path d="M74 50 V70 M82 42 V78 M90 54 V66 M98 46 V74 M106 56 V64"/></g><path d="M66 106 H112" stroke="var(--accent)" stroke-width="2" opacity=".5"/><path d="M72 106 L79 99 M99 106 L106 113" stroke="var(--accent)" stroke-width="2" opacity=".5"/><circle cx="89" cy="106" r="2.5" stroke="var(--accent)" stroke-width="2"/></svg>',
+    excerpt: "Imagine yourself in the cockpit of a fighter jet, practicing maneuvers over the desert of the American Southwest.",
+    note: "The voice that tells an F-15 pilot to pull up was recorded in the 1970s by a young actress named Kim Crow, and it got its name when a test pilot was asked how the new system had performed and answered that it was wonderful, “except for that Bitching Betty.” Bell, adapting her cultural history of talking machines, traces how a woman’s voice became the default for warning a man that something has gone wrong: engineers reasoned a female voice would cut through a cockpit full of men, while the phonetics literature of the period kept locating the difficulty of synthesizing women’s speech in women’s voices rather than in the spectrographs doing the measuring — one survey found fewer than five percent of studies focused on female speakers at all. The sharpest stretch is a detour through a 1983 New York Times op-ed on technosexism, whose author discovered that higher-pitched synthetic voices cost more to store on a chip and that manufacturers paid the premium anyway, on market research that amounted to asking professional men what sounded right to them. Four decades on the same argument is being had about Siri and Alexa, which is the quiet thesis: the defaults were set long before anyone thought to call them defaults."
+  },
+  {
+    n: 224,
+    title: "NIMBYs Discover Stonehenge",
+    author: "Andrew Patrick Clark",
+    venue: "McSweeney’s Internet Tendency",
+    year: 2026,
+    url: "https://www.mcsweeneys.net/articles/nimbys-discover-stonehenge",
+    mins: 3,
+    kind: "humor",
+    lean: "j",
+    added: "2026-12-21",
+    accent: "#77736A",
+    art: '<svg viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg"><rect x="10" y="14" width="100" height="92" stroke="var(--accent)" stroke-width="2" stroke-dasharray="7 6" opacity=".55"/><ellipse cx="60" cy="74" rx="38" ry="13" stroke="var(--accent)" stroke-width="1.5" stroke-dasharray="4 5" opacity=".4"/><g stroke="var(--accent)" stroke-width="2.5"><rect x="36" y="46" width="11" height="34"/><rect x="73" y="46" width="11" height="34"/><rect x="33" y="36" width="54" height="10"/></g><rect x="55" y="54" width="10" height="26" stroke="var(--accent)" stroke-width="2" opacity=".55"/><g stroke="var(--accent)" stroke-width="1.8" opacity=".5"><path d="M24 92 H88"/><path d="M30 92 V102 M42 92 V102 M54 92 V102 M66 92 V102 M78 92 V102"/></g></svg>',
+    excerpt: "Many years ago, around 3000 BC, a mysterious structure appeared in the village of Wiltshire.",
+    note: "Around 3000 BC a circle of stones appears on a plateau outside a village in Wiltshire, and the strangers who dragged it there are summoned before a council that convenes in the village pig pen. The objections arrive in flawless modern order: too much construction already, since two huts and three hovels went up just last year; stone is too modern a material, when wood and straw and pig feces are traditional; where will visitors park their carts; think of property values in an oversaturated hut market; and no environmental review has been conducted on land zoned for pasture. Clark’s joke is structural rather than topical — every line the council speaks is a line spoken at a planning meeting this month, and the builders’ mounting urge to strangle the villagers and bury them under the stones is the reader’s own. It ends with the builders admitting they are Celtic demons who moved the stones by dark magic and threatening a curse, whereupon the council approves the henge on the condition that the whole site be designated a historic district to prevent any further development."
   }
 ];
