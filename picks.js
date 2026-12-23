@@ -3572,5 +3572,53 @@ const PICKS = [
     art: '<svg viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg"><rect x="10" y="14" width="100" height="92" stroke="var(--accent)" stroke-width="2" stroke-dasharray="7 6" opacity=".55"/><ellipse cx="60" cy="74" rx="38" ry="13" stroke="var(--accent)" stroke-width="1.5" stroke-dasharray="4 5" opacity=".4"/><g stroke="var(--accent)" stroke-width="2.5"><rect x="36" y="46" width="11" height="34"/><rect x="73" y="46" width="11" height="34"/><rect x="33" y="36" width="54" height="10"/></g><rect x="55" y="54" width="10" height="26" stroke="var(--accent)" stroke-width="2" opacity=".55"/><g stroke="var(--accent)" stroke-width="1.8" opacity=".5"><path d="M24 92 H88"/><path d="M30 92 V102 M42 92 V102 M54 92 V102 M66 92 V102 M78 92 V102"/></g></svg>',
     excerpt: "Many years ago, around 3000 BC, a mysterious structure appeared in the village of Wiltshire.",
     note: "Around 3000 BC a circle of stones appears on a plateau outside a village in Wiltshire, and the strangers who dragged it there are summoned before a council that convenes in the village pig pen. The objections arrive in flawless modern order: too much construction already, since two huts and three hovels went up just last year; stone is too modern a material, when wood and straw and pig feces are traditional; where will visitors park their carts; think of property values in an oversaturated hut market; and no environmental review has been conducted on land zoned for pasture. Clark’s joke is structural rather than topical — every line the council speaks is a line spoken at a planning meeting this month, and the builders’ mounting urge to strangle the villagers and bury them under the stones is the reader’s own. It ends with the builders admitting they are Celtic demons who moved the stones by dark magic and threatening a curse, whereupon the council approves the henge on the condition that the whole site be designated a historic district to prevent any further development."
+  },
+  {
+    n: 225,
+    title: "The Android and the Human",
+    author: "Philip K. Dick",
+    venue: "SF Commentary (via Spora Studios)",
+    year: 1972,
+    url: "https://sporastudios.org/mark/courses/articles/Dick_the_android.pdf",
+    mins: 44,
+    kind: "talk",
+    lean: "b",
+    added: "2026-12-23",
+    accent: "#6B2D5C",
+    art: '<svg viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg"><circle cx="44" cy="52" r="28" stroke="var(--accent)" stroke-width="2.5"/><circle cx="76" cy="52" r="28" stroke="var(--accent)" stroke-width="2" stroke-dasharray="6 6" opacity=".6"/><path d="M26 52 C32 38 38 66 44 52 C50 38 56 66 62 52" stroke="var(--accent)" stroke-width="2" stroke-linecap="round"/><path d="M62 60 H70 V44 H78 V60 H86 V44 H94" stroke="var(--accent)" stroke-width="2" stroke-linejoin="round" opacity=".7"/><path d="M60 86 V106" stroke="var(--accent)" stroke-width="2.5"/><path d="M42 106 H78" stroke="var(--accent)" stroke-width="2" opacity=".5"/><circle cx="60" cy="52" r="3" stroke="var(--accent)" stroke-width="2"/></svg>',
+    excerpt: "It is the tendency of the so-called primitive mind to animate its environment.",
+    note: "In March 1972 Dick gave this speech at a science fiction convention in Vancouver, and in the letter that accompanied its publication he called it an attempt to sum up an entire lifetime of developing thought — one that contained, he hoped, the seed for his novels to come. It opens on the charge modern psychology levels at the so-called primitive mind, that it wrongly animates a dead world, and then turns the charge around: it is our own man-made environment of machines, electronic systems and interlinking homeostatic components that is now becoming quasi-alive. Cybernetics, as the late Norbert Wiener framed it, proposed studying machines to learn about people; Dick reverses the arrow and argues that the way to grasp what our constructs are up to is to look hard at what we ourselves are up to, with Lem quoted along the way on the day a man may have to be restrained from attempting to rape a sewing machine. It is the question his whole body of work keeps circling, stated plainly four years after Do Androids Dream of Electric Sheep? and a decade before Blade Runner put it on a screen."
+  },
+  {
+    n: 226,
+    title: "Stray Laguna",
+    author: "Nils Noé",
+    venue: "The Forge Literary Magazine",
+    year: 2026,
+    url: "https://forgelitmag.com/2026/12/14/stray-laguna/",
+    mins: 10,
+    kind: "fiction",
+    lean: "j",
+    added: "2026-12-23",
+    accent: "#D9A441",
+    art: '<svg viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg"><g stroke="var(--accent)" stroke-width="2.5"><path d="M20 78 V48 A10 10 0 0 1 40 48 V78"/><path d="M50 78 V48 A10 10 0 0 1 70 48 V78"/><path d="M80 78 V48 A10 10 0 0 1 100 48 V78"/></g><path d="M14 36 H106" stroke="var(--accent)" stroke-width="2" opacity=".55"/><path d="M8 70 C20 64 28 76 40 70 C52 64 60 76 72 70 C84 64 92 76 104 70" stroke="var(--accent)" stroke-width="2.5" stroke-linecap="round"/><path d="M8 84 C20 78 28 90 40 84 C52 78 60 90 72 84 C84 78 92 90 104 84" stroke="var(--accent)" stroke-width="2" stroke-dasharray="5 6" stroke-linecap="round" opacity=".45"/><path d="M8 98 C20 92 28 104 40 98 C52 92 60 104 72 98 C84 92 92 104 104 98" stroke="var(--accent)" stroke-width="2" stroke-dasharray="4 7" stroke-linecap="round" opacity=".3"/><circle cx="92" cy="22" r="8" stroke="var(--accent)" stroke-width="2" opacity=".6"/></svg>',
+    excerpt: "Laurie and I met in Venice back when Venice was still a thing. Our children don’t even believe it was a real place.",
+    note: "A man sits in the café where his wife used to work, beneath a framed tabloid front page reading HERE TODAY, GONDOLA, and tries to talk her out of leaving him. Venice is gone; so is Amsterdam, paved over before their children were born, and the kids assume the old photographs of streets made of water were computer-generated. Noé delivers the whole catastrophe in asides — a mask clicking into place with a hiss, forty-five in the shade all the time as the ultimate oppression tool, burglars who steal the matches and leave the laptop — while the foreground stays stubbornly domestic, down to a remembered grievance about people who say parm instead of parmesan. The last exchange is a joke about never being free on Thursdays, and it lands as the most tender thing in the story."
+  },
+  {
+    n: 227,
+    title: "Aliens Probably Have Consciousness",
+    author: "Kristen French",
+    venue: "Nautilus",
+    year: 2026,
+    url: "https://nautil.us/aliens-probably-have-consciousness-1282058",
+    mins: 11,
+    kind: "interview",
+    lean: "a",
+    added: "2026-12-23",
+    accent: "#2B3A8C",
+    art: '<svg viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg"><ellipse cx="60" cy="60" rx="50" ry="22" stroke="var(--accent)" stroke-width="2" stroke-dasharray="7 7" opacity=".45"/><ellipse cx="60" cy="60" rx="22" ry="50" stroke="var(--accent)" stroke-width="2" stroke-dasharray="7 7" opacity=".45"/><circle cx="60" cy="60" r="34" stroke="var(--accent)" stroke-width="1.6" opacity=".3"/><circle cx="44" cy="50" r="9" stroke="var(--accent)" stroke-width="2.5"/><circle cx="78" cy="72" r="6" stroke="var(--accent)" stroke-width="2.5"/><circle cx="60" cy="18" r="3.5" stroke="var(--accent)" stroke-width="2" opacity=".7"/><circle cx="102" cy="60" r="3.5" stroke="var(--accent)" stroke-width="2" opacity=".7"/><circle cx="18" cy="60" r="3.5" stroke="var(--accent)" stroke-width="2" opacity=".7"/><path d="M53 50 H35" stroke="var(--accent)" stroke-width="1.6" opacity=".5"/><path d="M72 72 H90" stroke="var(--accent)" stroke-width="1.6" opacity=".5"/></svg>',
+    excerpt: "In the early 1500s, Nicolaus Copernicus discovered that the Earth isn’t the center of the universe. The planets, he found, revolve around the sun.",
+    note: "Eric Schwitzgebel and Jeremy Pober took the Copernican Principle of Mediocrity — the cosmologist’s working assumption that Earth occupies no special position — and aimed it at consciousness, arguing that if behaviorally sophisticated aliens made of other stuff would count as conscious, the burden falls on anyone who wants to deny the same courtesy to minds made of silicon. Their bar is deliberately high and deliberately procedural — complex communication with something like generative grammar, complex cooperation, complex planning — and they decline to define consciousness at all, on the grounds that nobody has a working definition of life either and science proceeds anyway. The move is rhetorical as much as metaphysical, which Schwitzgebel says outright: the aim is to shift who has to make the argument, and he remains personally doubtful that anything now running is conscious. The best stretch is a digression on science fiction’s failure to imagine minds that are genuinely alien yet still on the edge of comprehensibility, with Vinge’s pack-minded tines and Egan’s Diaspora offered as the rare exceptions."
   }
 ];
