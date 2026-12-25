@@ -3620,5 +3620,53 @@ const PICKS = [
     art: '<svg viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg"><ellipse cx="60" cy="60" rx="50" ry="22" stroke="var(--accent)" stroke-width="2" stroke-dasharray="7 7" opacity=".45"/><ellipse cx="60" cy="60" rx="22" ry="50" stroke="var(--accent)" stroke-width="2" stroke-dasharray="7 7" opacity=".45"/><circle cx="60" cy="60" r="34" stroke="var(--accent)" stroke-width="1.6" opacity=".3"/><circle cx="44" cy="50" r="9" stroke="var(--accent)" stroke-width="2.5"/><circle cx="78" cy="72" r="6" stroke="var(--accent)" stroke-width="2.5"/><circle cx="60" cy="18" r="3.5" stroke="var(--accent)" stroke-width="2" opacity=".7"/><circle cx="102" cy="60" r="3.5" stroke="var(--accent)" stroke-width="2" opacity=".7"/><circle cx="18" cy="60" r="3.5" stroke="var(--accent)" stroke-width="2" opacity=".7"/><path d="M53 50 H35" stroke="var(--accent)" stroke-width="1.6" opacity=".5"/><path d="M72 72 H90" stroke="var(--accent)" stroke-width="1.6" opacity=".5"/></svg>',
     excerpt: "In the early 1500s, Nicolaus Copernicus discovered that the Earth isn’t the center of the universe. The planets, he found, revolve around the sun.",
     note: "Eric Schwitzgebel and Jeremy Pober took the Copernican Principle of Mediocrity — the cosmologist’s working assumption that Earth occupies no special position — and aimed it at consciousness, arguing that if behaviorally sophisticated aliens made of other stuff would count as conscious, the burden falls on anyone who wants to deny the same courtesy to minds made of silicon. Their bar is deliberately high and deliberately procedural — complex communication with something like generative grammar, complex cooperation, complex planning — and they decline to define consciousness at all, on the grounds that nobody has a working definition of life either and science proceeds anyway. The move is rhetorical as much as metaphysical, which Schwitzgebel says outright: the aim is to shift who has to make the argument, and he remains personally doubtful that anything now running is conscious. The best stretch is a digression on science fiction’s failure to imagine minds that are genuinely alien yet still on the edge of comprehensibility, with Vinge’s pack-minded tines and Egan’s Diaspora offered as the rare exceptions."
+  },
+  {
+    n: 228,
+    title: "The Miller Family’s 2026 Christmas Letter",
+    author: "J.K. Radomski",
+    venue: "Weekly Humorist",
+    year: 2026,
+    url: "https://weeklyhumorist.com/the-miller-familys-2026-christmas-letter/",
+    mins: 6,
+    kind: "humor",
+    lean: "j",
+    added: "2026-12-25",
+    accent: "#A33B2E",
+    art: '<svg viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg"><g stroke="var(--accent)" stroke-linecap="round" stroke-linejoin="round" fill="none"><rect x="16" y="16" width="88" height="52" rx="3" stroke-width="2.3"/><path d="M16 19 L60 50 L104 19" stroke-width="1.9" opacity=".8"/><path d="M44 96 L60 70 L76 96" stroke-width="2.4"/><circle cx="60" cy="88" r="5.5" stroke-width="2"/><path d="M14 104 H106" stroke-width="2" opacity=".55"/><path d="M26 99 V104 M34 100 V104" stroke-width="1.5" opacity=".4"/><path d="M86 99 V104 M94 100 V104" stroke-width="1.5" opacity=".4"/><circle cx="96" cy="78" r="3" stroke-width="1.7" opacity=".7"/></g></svg>',
+    excerpt: "Because some of you haven’t heard from us since last Christmas, and frankly, that’s a shame.",
+    note: "A family round-robin in which the hydrangea’s performance — seven blooms, up from five, “a 40% increase, and a figure that speaks for itself” — gets more anxious attention than the fact that the Millers’ son is slowly becoming a garden ornament. The joke is structural: every bulletin about toothpaste, garden hose or the two-speed bathroom fan is followed immediately by a reproach aimed at whoever failed to reply last year, and Tyler’s transformation (stiffening knees, granite skin, eighteen inches tall, a pointed red growth on his head) is filed in the same managerial register as the basement batteries Steve has sorted by manufacturer and remaining charge. It builds to an enclosed reader survey asking recipients to rank the year’s developments in order of personal significance, with the ongoing medical situation listed third, below the hose. The curse that started it all was issued by a fortune teller responding to a one-star Yelp review, which is the most 2026 detail in it."
+  },
+  {
+    n: 229,
+    title: "Apocalypse Now and Then",
+    author: "Arundhati Roy",
+    venue: "Equator",
+    year: 2026,
+    url: "https://www.equator.org/articles/arundhati-roy-artificial-intelligence",
+    mins: 22,
+    kind: "essay",
+    lean: "a",
+    added: "2026-12-25",
+    accent: "#3B2E5A",
+    art: '<svg viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg"><g stroke="var(--accent)" stroke-linecap="round" fill="none"><path d="M18 18 L30 42" stroke-width="2" opacity=".75"/><path d="M38 14 L50 38" stroke-width="2" opacity=".6"/><path d="M58 18 L70 42" stroke-width="2" opacity=".75"/><path d="M78 14 L90 38" stroke-width="2" opacity=".6"/><path d="M98 20 L108 40" stroke-width="2" opacity=".45"/><path d="M22 58 H98" stroke-width="2.6"/><path d="M30 74 H54" stroke-width="2.4" opacity=".8"/><path d="M68 74 H92" stroke-width="2.4" opacity=".8"/><path d="M38 88 H84" stroke-width="2.2" opacity=".55"/><path d="M48 101 H72" stroke-width="2" opacity=".35"/><circle cx="61" cy="74" r="4.5" stroke-width="2"/></g></svg>',
+    excerpt: "Artificial intelligence is capitalism’s final destination",
+    note: "Roy opens on the em dash — she has used two in her first paragraph, which is a tell, so perhaps she did not write the essay at all, and the only way to settle it would be to ask an app. From there it widens into the political economy underneath the panic: intelligence sold on a meter like electricity or water, a young Anthropic employee resigning because his conscience would not let him keep working on something that might annihilate the species, and the class-action notice offering her a couple of thousand dollars per title for books taken from pirate sites to train a model, complete with a claim number and a pin code. “It’s like having the organs of my body harvested without my knowing,” she writes, and the line is characteristic — the argument runs on images rather than on numbers, and it is funnier and angrier than a brief would be. What holds it together is the premise she takes from the first verse of John: that disrupting the relationship between humans and language will undermine every semblance of social coherence."
+  },
+  {
+    n: 230,
+    title: "The case for global benefit from AI",
+    author: "Iason Gabriel and Atoosa Kasirzadeh",
+    venue: "DeepMind Institute",
+    year: 2026,
+    url: "https://institute.deepmind.com/essays/the-case-for-global-benefit-from-ai/",
+    mins: 12,
+    kind: "philosophy",
+    lean: "b",
+    added: "2026-12-25",
+    accent: "#2E7D6E",
+    art: '<svg viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg"><g stroke="var(--accent)" stroke-linecap="round" stroke-linejoin="round" fill="none"><circle cx="60" cy="60" r="42" stroke-width="1.8" stroke-dasharray="6 6" opacity=".45"/><path d="M60 98 V62" stroke-width="2.4"/><path d="M60 78 L44 64 M60 78 L76 64" stroke-width="2"/><path d="M60 64 L50 50 M60 64 L70 50" stroke-width="1.8" opacity=".8"/><path d="M60 52 L54 42 M60 52 L66 42" stroke-width="1.6" opacity=".6"/><path d="M34 100 Q22 72 38 46" stroke-width="2.3"/><path d="M86 100 Q98 72 82 46" stroke-width="2.3"/><circle cx="38" cy="43" r="3" stroke-width="1.8" opacity=".7"/><circle cx="82" cy="43" r="3" stroke-width="1.8" opacity=".7"/></g></svg>',
+    excerpt: "In the early 1600s, the Chamberlens, who were a family of surgeons living in London, invented a device that dramatically improved survival rates for mothers and children during difficult births: the obstetric forceps.",
+    note: "The essay opens on the obstetric forceps, invented by the Chamberlen family of London surgeons around 1600 and then kept secret for a century — hidden in a gilded case, witnesses banished, mothers blindfolded during labour — until a concealed trapdoor in the old family home gave up three pairs in 1813 and the cost of the secret became countable in lives. Set against it is Volvo’s decision to give the three-point seat belt away. What follows is an unfashionably analytic argument in four moves: a right to the benefits of technology, fairness against the lottery of birth, the waste of squandered human potential, and a reciprocity claim that takes Nozick’s busker seriously before refusing it, on the ground that researchers drawing on a centuries-old common store of mathematics are participants in a practice rather than passers-by who happen to overhear it. The conclusion is phrased as a debt rather than an aspiration — that everyone holds a moral claim to benefit from advanced AI, and that the people building it inherit obligations they did not choose."
   }
 ];
