@@ -3668,5 +3668,53 @@ const PICKS = [
     art: '<svg viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg"><g stroke="var(--accent)" stroke-linecap="round" stroke-linejoin="round" fill="none"><circle cx="60" cy="60" r="42" stroke-width="1.8" stroke-dasharray="6 6" opacity=".45"/><path d="M60 98 V62" stroke-width="2.4"/><path d="M60 78 L44 64 M60 78 L76 64" stroke-width="2"/><path d="M60 64 L50 50 M60 64 L70 50" stroke-width="1.8" opacity=".8"/><path d="M60 52 L54 42 M60 52 L66 42" stroke-width="1.6" opacity=".6"/><path d="M34 100 Q22 72 38 46" stroke-width="2.3"/><path d="M86 100 Q98 72 82 46" stroke-width="2.3"/><circle cx="38" cy="43" r="3" stroke-width="1.8" opacity=".7"/><circle cx="82" cy="43" r="3" stroke-width="1.8" opacity=".7"/></g></svg>',
     excerpt: "In the early 1600s, the Chamberlens, who were a family of surgeons living in London, invented a device that dramatically improved survival rates for mothers and children during difficult births: the obstetric forceps.",
     note: "The essay opens on the obstetric forceps, invented by the Chamberlen family of London surgeons around 1600 and then kept secret for a century — hidden in a gilded case, witnesses banished, mothers blindfolded during labour — until a concealed trapdoor in the old family home gave up three pairs in 1813 and the cost of the secret became countable in lives. Set against it is Volvo’s decision to give the three-point seat belt away. What follows is an unfashionably analytic argument in four moves: a right to the benefits of technology, fairness against the lottery of birth, the waste of squandered human potential, and a reciprocity claim that takes Nozick’s busker seriously before refusing it, on the ground that researchers drawing on a centuries-old common store of mathematics are participants in a practice rather than passers-by who happen to overhear it. The conclusion is phrased as a debt rather than an aspiration — that everyone holds a moral claim to benefit from advanced AI, and that the people building it inherit obligations they did not choose."
+  },
+  {
+    n: 231,
+    title: "The Sound of Children Screaming",
+    author: "Rachael K. Jones",
+    venue: "Nightmare Magazine",
+    year: 2023,
+    url: "https://www.nightmare-magazine.com/fiction/the-sound-of-children-screaming/",
+    mins: 20,
+    kind: "fiction",
+    lean: "j",
+    added: "2026-12-27",
+    accent: "#4A6670",
+    art: '<svg viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg"><g stroke="var(--accent)" stroke-linecap="round" stroke-linejoin="round" fill="none"><rect x="34" y="16" width="52" height="88" rx="3" stroke-width="2.4"/><path d="M44 86 L54 58 L64 86" stroke-width="2"/><path d="M58 86 L70 50 L82 86" stroke-width="2" opacity=".6"/><path d="M38 86 H86" stroke-width="1.6" stroke-dasharray="4 4"/><circle cx="72" cy="32" r="6" stroke-width="1.8" opacity=".75"/></g></svg>',
+    excerpt: "You know the one about the Gun. The Gun goes where it wants to.",
+    note: "A school shooting told as a fairy tale, in titled fragments — THE GUN, THE PORTAL, THE MOUSE — where each is a character rather than an event: the Gun goes where it wants to, and the Portal is the bullet-proof classroom vault sold at gun shows, funded by bake sales and cereal box tops, bought at the expense of pencils and a music teacher, and not wheelchair-accessible. When its door opens again the children are somewhere else, in a talking-animal kingdom where a knee-high mouse in a tricorn hat, grooming blood from between his claws, makes a rehearsed and tearful plea for someone else to fight his wars. Jones takes the portal-fantasy machinery of Narnia and Redwall and turns it on what adults ask children to absorb on their behalf, and the restraint of the prose is what makes it land — a Nebula finalist that reads like policy criticism written in the grammar of myth. Content note: gun violence and child death, named plainly by the magazine at the top of the story."
+  },
+  {
+    n: 232,
+    title: "David Attenborough and the Voice That Revealed a Planet",
+    author: "Danny Chau",
+    venue: "The Ringer",
+    year: 2026,
+    url: "https://www.theringer.com/2026/05/04/tv/david-attenborough-voice-nature-earth-100-years",
+    mins: 30,
+    kind: "journalism",
+    lean: "b",
+    added: "2026-12-27",
+    accent: "#3F7A4A",
+    art: '<svg viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg"><g stroke="var(--accent)" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M30 96 L52 30 L74 96 Z" stroke-width="2.4"/><path d="M40 78 H64" stroke-width="1.6" opacity=".7"/><path d="M44 62 H60" stroke-width="1.6" opacity=".7"/><path d="M26 96 H94" stroke-width="2"/><path d="M80 42 A24 24 0 0 1 80 84" stroke-width="2" opacity=".8"/><path d="M90 30 A36 36 0 0 1 90 94" stroke-width="1.8" stroke-dasharray="5 5" opacity=".5"/></g></svg>',
+    excerpt: "Four decades ago, Sir David Attenborough traveled to Nigeria to examine a complex insect society built by more than a million constituents with no more than five brain cells apiece.",
+    note: "A centenary profile that opens six feet underground, inside a Nigerian termite mound in 1990, with the most trusted voice on television reduced to yelps as soldier termites swarm the man narrating their evaporative air-conditioning. What follows treats a voice as a historical instrument: eight unbroken decades of recording, a career that began on air during the baby boom and is still premiering documentaries five generations later, and the strange authority of a very old man describing a planet he has personally watched change. The reporting from the BBC's Natural History Unit supplies the comedy and the ache in equal measure — including the life-size cardboard Attenborough that has stood in its creative director's office for thirty-five years, propped at Zoom-height beside him. It is also honest about the bind at the center of the work: the Anthropocene's best witness narrates it in the register of wonder, and the wonder is what makes the warning audible."
+  },
+  {
+    n: 233,
+    title: "The dumbing-down of programming (Part Two)",
+    author: "Ellen Ullman",
+    venue: "Salon",
+    year: 1998,
+    url: "https://www.salon.com/1998/05/13/feature_320/",
+    mins: 10,
+    kind: "essay",
+    lean: "a",
+    added: "2026-12-27",
+    accent: "#2F8FA8",
+    art: '<svg viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg"><g stroke="var(--accent)" stroke-linecap="round" stroke-linejoin="round" fill="none"><rect x="18" y="22" width="84" height="60" rx="4" stroke-width="2.4"/><path d="M28 38 H60" stroke-width="2"/><path d="M28 50 H72" stroke-width="1.8" opacity=".75"/><path d="M28 61 H54" stroke-width="1.8" stroke-dasharray="4 4" opacity=".55"/><path d="M28 72 H78" stroke-width="1.6" stroke-dasharray="2 5" opacity=".3"/><path d="M48 82 V94" stroke-width="2"/><path d="M34 94 H86" stroke-width="2.2"/></g></svg>',
+    excerpt: "I used to pass by a large computer system with the feeling that it represented the summed-up knowledge of human beings.",
+    note: "A working San Francisco engineer's account of what happens to expertise once it is swallowed by software, written in 1998 and sharper than most of what has been written on the subject since. Its central claim is that knowledge changes state when it passes into code — water turned to ice, something we can run but no longer rethink — and its evidence is the Y2K-era FAA, advised by IBM to replace the national air-traffic control system outright because there was no one left who understood the inner workings of the host computer. Ullman watches a team fluent in wizards and Foundation Classes generate thousands of lines in an afternoon and then go blank the moment debugging begins, and she closes at Netscape's source-release party, where the newly freed browser code is projected above a room of drinking engineers, badly focused and scrolling too fast to read. Twenty-eight years on, an essay about click-and-drag reads as a forecast of a different kind of generated code."
   }
 ];
