@@ -3716,5 +3716,53 @@ const PICKS = [
     art: '<svg viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg"><g stroke="var(--accent)" stroke-linecap="round" stroke-linejoin="round" fill="none"><rect x="18" y="22" width="84" height="60" rx="4" stroke-width="2.4"/><path d="M28 38 H60" stroke-width="2"/><path d="M28 50 H72" stroke-width="1.8" opacity=".75"/><path d="M28 61 H54" stroke-width="1.8" stroke-dasharray="4 4" opacity=".55"/><path d="M28 72 H78" stroke-width="1.6" stroke-dasharray="2 5" opacity=".3"/><path d="M48 82 V94" stroke-width="2"/><path d="M34 94 H86" stroke-width="2.2"/></g></svg>',
     excerpt: "I used to pass by a large computer system with the feeling that it represented the summed-up knowledge of human beings.",
     note: "A working San Francisco engineer's account of what happens to expertise once it is swallowed by software, written in 1998 and sharper than most of what has been written on the subject since. Its central claim is that knowledge changes state when it passes into code — water turned to ice, something we can run but no longer rethink — and its evidence is the Y2K-era FAA, advised by IBM to replace the national air-traffic control system outright because there was no one left who understood the inner workings of the host computer. Ullman watches a team fluent in wizards and Foundation Classes generate thousands of lines in an afternoon and then go blank the moment debugging begins, and she closes at Netscape's source-release party, where the newly freed browser code is projected above a room of drinking engineers, badly focused and scrolling too fast to read. Twenty-eight years on, an essay about click-and-drag reads as a forecast of a different kind of generated code."
+  },
+  {
+    n: 234,
+    title: "An Epistemological Nightmare",
+    author: "Raymond Smullyan",
+    venue: "Philosophical Fantasies",
+    year: 1982,
+    url: "https://web.mit.edu/dpolicar/www/writing/prose/text/epistemologicalNightmare.html",
+    mins: 19,
+    kind: "philosophy",
+    lean: "b",
+    added: "2026-12-29",
+    accent: "#D1332E",
+    art: '<svg viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg"><g stroke="var(--accent)" stroke-linecap="round" stroke-linejoin="round" fill="none"><rect x="42" y="40" width="36" height="44" rx="2" stroke-width="2.6"/><path d="M50 40 V84" stroke-width="1.8"/><rect x="32" y="30" width="56" height="64" rx="4" stroke-width="1.9" stroke-dasharray="7 5" opacity=".7"/><rect x="22" y="20" width="76" height="84" rx="6" stroke-width="1.6" stroke-dasharray="4 6" opacity=".45"/><rect x="12" y="10" width="96" height="104" rx="8" stroke-width="1.4" stroke-dasharray="2 7" opacity=".28"/></g></svg>',
+    excerpt: "Frank is in the office of an eye doctor. The doctor holds up a book and asks \"What color is it?\"",
+    note: "A comic play in five short scenes by a logician who understood that the regress is the joke. Frank, cautious after an eye complaint, will say only that a book seems red to him, and is told he is wrong: an “experimental epistemologist” has him wired to a brain-reading machine, and the machine reports that it doesn’t. From there Smullyan drives the oldest certainty in the philosophy of mind, that nobody can be mistaken about how things seem to them, straight off a cliff, and then turns the machine on its inventor, who can no longer say whether he is frightened without checking the dials. The crisis arrives when the device advises him to stop trusting the device. Written in 1982, it is a vaudeville routine about introspection that has quietly become a parable about handing one’s self-knowledge to an instrument."
+  },
+  {
+    n: 235,
+    title: "Area Man Buys Paper",
+    author: "Ariel Levy",
+    venue: "The New Yorker",
+    year: 2026,
+    url: "https://www.newyorker.com/magazine/2026/12/28/area-man-buys-paper",
+    mins: 23,
+    kind: "profile",
+    lean: "j",
+    added: "2026-12-29",
+    accent: "#8A8F2A",
+    art: '<svg viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg"><g stroke="var(--accent)" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M60 26 C92 42 98 66 90 82 C82 98 38 98 30 82 C22 66 28 42 60 26 Z" stroke-width="2.4"/><path d="M60 26 C78 46 80 68 74 94" stroke-width="1.8" opacity=".75"/><path d="M60 26 C42 46 40 68 46 94" stroke-width="1.8" opacity=".75"/><path d="M60 26 V94" stroke-width="1.5" stroke-dasharray="4 5" opacity=".5"/><path d="M60 26 C58 18 52 14 46 12 M60 26 C62 18 68 14 74 12" stroke-width="2"/><path d="M34 106 H86" stroke-width="2.2"/></g></svg>',
+    excerpt: "Ben Collins, the C.E.O. of the satirical newspaper The Onion, grew up in Byfield, Massachusetts, a woodsy area once distinguished by the country’s oldest water-powered snuff mill (now defunct). He was perhaps a little under-stimulated.",
+    note: "Ben Collins covered online extremism until the beat wore through him, then asked Bluesky how one goes about buying The Onion, and found himself running it. Levy’s profile is a delight on the machinery of the joke — writers pitching some fifteen hundred headlines a week to a room that answers “sure” or says nothing, a print edition revived on the theory that the jokes simply work better on paper — and then it follows him into the attempt to buy Infowars, with the blessing of parents whose murdered children Alex Jones spent a decade calling a hoax. Those pages are hard, and the piece earns its laughs by not looking away from them. What emerges is a portrait of an information economy so far gone that a fake newspaper has out-circulated The Washington Post. Asked to explain the success, Collins offers the best line in it: “The degradation of everything else?”"
+  },
+  {
+    n: 236,
+    title: "Say Goodbye to the Undersea Cable That Made the Global Internet Possible",
+    author: "Jane Ruffino",
+    venue: "WIRED",
+    year: 2026,
+    url: "https://www.wired.com/story/say-goodbye-to-the-undersea-cable-that-made-the-global-internet-possible/",
+    mins: 20,
+    kind: "journalism",
+    lean: "a",
+    added: "2026-12-29",
+    accent: "#1F4E8C",
+    art: '<svg viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg"><g stroke="var(--accent)" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M34 34 H86 L78 48 H42 Z" stroke-width="2.4"/><path d="M56 34 V22 H70 V34" stroke-width="1.8" opacity=".75"/><path d="M12 48 Q22 42 32 48 M88 48 Q98 42 108 48" stroke-width="1.8" opacity=".6"/><path d="M42 48 C30 66 58 74 46 92 C42 99 32 102 14 102" stroke-width="2.6"/><path d="M50 102 H106" stroke-width="1.8" stroke-dasharray="3 7" opacity=".5"/><circle cx="84" cy="78" r="3" stroke-width="1.6" opacity=".6"/><circle cx="94" cy="68" r="2" stroke-width="1.4" opacity=".45"/></g></svg>',
+    excerpt: "Sharks are innocent. Or at least they’re not eating the internet.",
+    note: "TAT-8 was the first fiber-optic cable to cross an ocean, and this is a report from its funeral: a trip aboard the Maasvliet, the ship whose crew is hauling thousands of kilometers of it back up off the Atlantic floor. Ruffino, who is writing a doctorate on the archaeology of the undersea network, clears the sharks of all charges in her opening line and then gets to her real quarrel, with the lazy idea that nobody notices infrastructure until it breaks. A few thousand people notice it every day, at sea or under drifts of permits and purchase orders, and their labor is what allows billions of others the luxury of forgetting. The result is technology writing with salt on it, funny and unhurried, and an elegy for a machine that remade the world and then became scrap."
   }
 ];
