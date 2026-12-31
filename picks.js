@@ -3764,5 +3764,53 @@ const PICKS = [
     art: '<svg viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg"><g stroke="var(--accent)" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M34 34 H86 L78 48 H42 Z" stroke-width="2.4"/><path d="M56 34 V22 H70 V34" stroke-width="1.8" opacity=".75"/><path d="M12 48 Q22 42 32 48 M88 48 Q98 42 108 48" stroke-width="1.8" opacity=".6"/><path d="M42 48 C30 66 58 74 46 92 C42 99 32 102 14 102" stroke-width="2.6"/><path d="M50 102 H106" stroke-width="1.8" stroke-dasharray="3 7" opacity=".5"/><circle cx="84" cy="78" r="3" stroke-width="1.6" opacity=".6"/><circle cx="94" cy="68" r="2" stroke-width="1.4" opacity=".45"/></g></svg>',
     excerpt: "Sharks are innocent. Or at least they’re not eating the internet.",
     note: "TAT-8 was the first fiber-optic cable to cross an ocean, and this is a report from its funeral: a trip aboard the Maasvliet, the ship whose crew is hauling thousands of kilometers of it back up off the Atlantic floor. Ruffino, who is writing a doctorate on the archaeology of the undersea network, clears the sharks of all charges in her opening line and then gets to her real quarrel, with the lazy idea that nobody notices infrastructure until it breaks. A few thousand people notice it every day, at sea or under drifts of permits and purchase orders, and their labor is what allows billions of others the luxury of forgetting. The result is technology writing with salt on it, funny and unhurried, and an elegy for a machine that remade the world and then became scrap."
+  },
+  {
+    n: 237,
+    title: "The Things",
+    author: "Peter Watts",
+    venue: "Clarkesworld Magazine",
+    year: 2010,
+    url: "https://clarkesworldmagazine.com/watts_01_10/",
+    mins: 30,
+    kind: "fiction",
+    lean: "j",
+    added: "2026-12-31",
+    accent: "#7FA3B5",
+    art: '<svg viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg"><g stroke="var(--accent)" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M10 100 H110" stroke-width="2.2"/><path d="M60 100 C58 78 40 74 34 56 M60 100 C62 76 82 72 86 52 M60 100 C60 74 58 62 60 40" stroke-width="2.4"/><circle cx="34" cy="46" r="10" stroke-width="2.2"/><circle cx="60" cy="30" r="10" stroke-width="2.2"/><circle cx="86" cy="42" r="10" stroke-width="2.2"/><path d="M44 47 C50 52 48 36 51 33 M70 31 C76 34 72 44 76 44" stroke-width="1.6" stroke-dasharray="3 5" opacity=".7"/><path d="M12 22 H24 M96 18 H110 M8 70 H22 M98 74 H112 M14 86 H30" stroke-width="1.4" opacity=".4"/></g></svg>',
+    excerpt: "I am being Blair. I escape out the back as the world comes in through the front.",
+    note: "John Carpenter’s The Thing, retold by the Thing. In Watts’s version the monster in the Antarctic ice is a missionary, a vast shared mind that has spread across a thousand worlds in what it calls communion, and it cannot understand why this one keeps setting it on fire. The horror runs backward: the creature works out what a human brain is and recoils from a “thinking cancer” sealed in bone, a soul that can never touch another. No knowledge of the film is needed, though it sharpens every scene. It won the Shirley Jackson Award and works as both a siege story and a serious puzzle about where a self begins and ends; be warned of body horror throughout and a last line of deliberate sexual violence, meant to undo all the sympathy that came before it."
+  },
+  {
+    n: 238,
+    title: "Reality has a surprising amount of detail",
+    author: "John Salvatier",
+    venue: "johnsalvatier.org",
+    year: 2017,
+    url: "https://johnsalvatier.org/blog/2017/reality-has-a-surprising-amount-of-detail",
+    mins: 9,
+    kind: "essay",
+    lean: "a",
+    added: "2026-12-31",
+    accent: "#A8652D",
+    art: '<svg viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg"><g stroke="var(--accent)" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M14 104 H34 V86 H54 V68 H74 V50 H94 V32 H108" stroke-width="2.6"/><path d="M14 90 L96 16" stroke-width="1.6" stroke-dasharray="4 6" opacity=".55"/><circle cx="74" cy="68" r="17" stroke-width="2"/><path d="M86 80 L100 96" stroke-width="2.4"/><path d="M64 74 H69 V69 H74 V64 H79 V59 H84" stroke-width="1.5" opacity=".8"/></g></svg>',
+    excerpt: "My dad’s preferred method of improving his lot was improving lots, and my brother and I were “voluntarily” recruited to help working on the buildings we owned.",
+    note: "An essay about epistemology disguised as an essay about building basement stairs. Salvatier spent his teenage years hauling lumber for his father, and he uses the job’s endless small betrayals (warped boards, wandering screws, angles nobody can quite work out) to argue that everything is this fiddly once you get close, including boiling water, which turns out to have no tidy boiling point at all. Then comes the unsettling turn. Details not yet noticed are invisible and details long since mastered become transparent, so a mind that is stuck has no way of feeling stuck. It is short, plain and funny about family arguments, and it leaves behind the suspicion that the evidence against a favorite idea has been sitting in plain view all along."
+  },
+  {
+    n: 239,
+    title: "Brain-Eating Lizards Are Here to Stay, So We Might as Well Get Used to Them",
+    author: "Devon Halliday",
+    venue: "McSweeney’s Internet Tendency",
+    year: 2026,
+    url: "https://www.mcsweeneys.net/articles/brain-eating-lizards-are-here-to-stay-so-we-might-as-well-get-used-to-them",
+    mins: 3,
+    kind: "humor",
+    lean: "b",
+    added: "2026-12-31",
+    accent: "#4FA62B",
+    art: '<svg viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg"><g stroke="var(--accent)" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M30 74 C20 50 36 26 62 28 C88 28 100 50 90 72 C86 82 78 84 76 96 H46 C46 84 34 84 30 74 Z" stroke-width="2.4"/><ellipse cx="92" cy="18" rx="12" ry="7" stroke-width="2.4"/><path d="M80 18 C73 18 71 22 72 28 C74 42 52 38 50 50 C48 62 66 60 64 72" stroke-width="2.6"/><path d="M72 24 L62 16 M73 34 L84 40 M56 43 L48 36 M54 57 L44 62" stroke-width="1.8"/><circle cx="95" cy="16" r="1.4" stroke-width="1.6"/><path d="M50 106 H72" stroke-width="2" opacity=".6"/></g></svg>',
+    excerpt: "When I first heard that an invasive breed of brain-eating lizards was multiplying rapidly across North America, I had the same reaction you did: I was skeptical.",
+    note: "Three-foot lizards are eating people’s brains, and the narrator would like everyone to be more open-minded about it. Halliday never names the technology at issue, though the magazine files the piece under “A.I.”, and the restraint is what makes it sting: the phrases could be lifted from any week’s op-ed page, from the useful functions that will surely emerge to the pity for neighbors who risk being left behind. The logic of inevitability gets followed cheerfully all the way down, by someone with a lizard on each shoulder and hundreds more breeding in the backyard. It takes three minutes and lands on the one possibility its speaker finds unthinkable, that people might simply decide otherwise."
   }
 ];
