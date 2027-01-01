@@ -3812,5 +3812,53 @@ const PICKS = [
     art: '<svg viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg"><g stroke="var(--accent)" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M30 74 C20 50 36 26 62 28 C88 28 100 50 90 72 C86 82 78 84 76 96 H46 C46 84 34 84 30 74 Z" stroke-width="2.4"/><ellipse cx="92" cy="18" rx="12" ry="7" stroke-width="2.4"/><path d="M80 18 C73 18 71 22 72 28 C74 42 52 38 50 50 C48 62 66 60 64 72" stroke-width="2.6"/><path d="M72 24 L62 16 M73 34 L84 40 M56 43 L48 36 M54 57 L44 62" stroke-width="1.8"/><circle cx="95" cy="16" r="1.4" stroke-width="1.6"/><path d="M50 106 H72" stroke-width="2" opacity=".6"/></g></svg>',
     excerpt: "When I first heard that an invasive breed of brain-eating lizards was multiplying rapidly across North America, I had the same reaction you did: I was skeptical.",
     note: "Three-foot lizards are eating people’s brains, and the narrator would like everyone to be more open-minded about it. Halliday never names the technology at issue, though the magazine files the piece under “A.I.”, and the restraint is what makes it sting: the phrases could be lifted from any week’s op-ed page, from the useful functions that will surely emerge to the pity for neighbors who risk being left behind. The logic of inevitability gets followed cheerfully all the way down, by someone with a lizard on each shoulder and hundreds more breeding in the backyard. It takes three minutes and lands on the one possibility its speaker finds unthinkable, that people might simply decide otherwise."
+  },
+  {
+    n: 240,
+    title: "Where Does the Mind End?",
+    author: "Priyamvada Modak",
+    venue: "Aeon",
+    year: 2026,
+    url: "https://aeon.co/essays/more-than-hard-or-real-the-problem-of-consciousness-is-big",
+    mins: 15,
+    kind: "philosophy",
+    lean: "b",
+    added: "2027-01-01",
+    accent: "#8E5FC7",
+    art: '<svg viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg"><g stroke="var(--accent)" stroke-linecap="round" stroke-linejoin="round" fill="none"><circle cx="46" cy="66" r="15" stroke-width="2.4"/><circle cx="78" cy="58" r="10" stroke-width="2.4"/><path d="M61 62 L68 60" stroke-width="2"/><ellipse cx="60" cy="62" rx="37" ry="27" stroke-width="2" stroke-dasharray="7 6" opacity=".7"/><ellipse cx="60" cy="62" rx="52" ry="42" stroke-width="1.6" stroke-dasharray="2 8" opacity=".45"/><circle cx="42" cy="64" r="2" stroke-width="1.8"/><circle cx="50" cy="70" r="2" stroke-width="1.8"/><circle cx="78" cy="58" r="2" stroke-width="1.8"/></g></svg>',
+    excerpt: "Consciousness may not need a brain. If it arises from how parts interact, then fish, AI and even whole societies could have it",
+    note: "A child trips in a field and her mother scoops her up. Modak tells that scene twice, once as a story and once as two clusters of cells colliding, and then asks the question the second version cannot answer: how many minds were there? Most theories of consciousness begin with a list of who has it and work backward. This essay runs the other way, and the boundaries start to slide, first to fish that recognize their own photographs, then to machines, then to crowds of people who might together amount to something that none of them could feel. It is clear about what is evidence and what is speculation, and its closing line takes the cozy opening picture and quietly makes it strange."
+  },
+  {
+    n: 241,
+    title: "Bad Santa",
+    author: "Jeff Maysh",
+    venue: "Slate",
+    year: 2026,
+    url: "https://slate.com/life/2026/12/christmas-crime-pennsylvania-santa-claus-kidnap.html",
+    mins: 20,
+    kind: "journalism",
+    lean: "j",
+    added: "2027-01-01",
+    accent: "#9E1B3C",
+    art: '<svg viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg"><g stroke="var(--accent)" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M32 62 C34 34 58 18 82 30 C92 35 96 46 96 56" stroke-width="2.6"/><circle cx="96" cy="63" r="7" stroke-width="2.2"/><rect x="24" y="62" width="58" height="13" rx="6.5" stroke-width="2.4"/><path d="M14 92 L34 92 L42 82 L52 104 L62 84 L70 92 L106 92" stroke-width="2.2"/><path d="M62 34 C70 42 76 50 78 62" stroke-width="1.6" stroke-dasharray="4 5" opacity=".55"/></g></svg>',
+    excerpt: "In 1983, a stockbroker let Santa Claus drive him home from the company holiday party. Big mistake.",
+    note: "Four days before Christmas in 1983, a man in a Santa suit walked into a Pittsburgh brokerage’s drunken office party, handed out flowers, and left with a stockbroker in his van. Under the beard was a ruined country doctor who had lost his fortune on gold futures and decided that someone must have stolen it. Maysh works from court records and the surviving witnesses, including the hired accomplice, and he has a fine eye for the absurd: the homemade electric chair that won’t start, the captor mixing his prisoner a Manhattan. The comedy never quite covers the cruelty, which is real and described in some detail. Underneath the caper is a bleak little study of grievance, and of a man who would sooner believe in a conspiracy than in a bad bet."
+  },
+  {
+    n: 242,
+    title: "How Complex Systems Fail",
+    author: "Richard I. Cook",
+    venue: "Cognitive Technologies Laboratory, University of Chicago",
+    year: 1998,
+    url: "https://how.complexsystems.fail/",
+    mins: 7,
+    kind: "essay",
+    lean: "a",
+    added: "2027-01-01",
+    accent: "#E3B505",
+    art: '<svg viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg"><g stroke="var(--accent)" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M30 20 V46 M30 58 V100" stroke-width="2.6"/><path d="M50 20 V50 M50 62 V76 M50 86 V100" stroke-width="2.6"/><path d="M70 20 V32 M70 42 V54 M70 66 V100" stroke-width="2.6"/><path d="M90 20 V58 M90 70 V100" stroke-width="2.6"/><path d="M10 49 L108 67" stroke-width="1.8" stroke-dasharray="5 5" opacity=".75"/><path d="M99 60 L108 67 L98 71" stroke-width="1.8" opacity=".75"/></g></svg>',
+    excerpt: "Complex systems are intrinsically hazardous systems.",
+    note: "Eighteen numbered propositions about disaster, written by a physician and applicable to nearly everything. Cook’s subject was patient safety, but hospitals, power grids and airlines all turn out to share the same unnerving condition: they are always partly broken, and they keep running because the people inside them keep improvising. From there he takes apart the comforts of the official inquiry. There is no root cause, hindsight makes every warning look obvious, and the fix imposed afterward usually adds a new way to fail. The prose is dry as a manual, which only makes lines like “Catastrophe is always just around the corner” land harder. It takes seven minutes, and no institution’s account of its own accident sounds quite the same afterward."
   }
 ];
